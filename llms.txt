@@ -6,12 +6,12 @@
 
 ## Мои проекты
 
-- JET Powerbanks Argentina — Consultant, Integrator, Developer. Международный шеринг пауэрбанков. Заход в Аргентину.
-- ALTA Community — Consultant, Integrator, Developer. Сообщество предпринимателей, экспертов и инвесторов.
-- VR Arena — Consultant, Integrator. Сеть VR-клубов в Буэнос-Айресе: игры, праздники и корпоративы.
-- Latigo — Co-founder, Developer. Импорт из Китая и продажи на Mercado Libre.
-- PilotaVenta — Founder, Developer. Рабочее место продавца Mercado Libre вместо кабинета самой площадки.
-- PicadaRica — Founder. Премиальное вяленое мясо и своя сеть продавцов.
+- PilotaVenta — Founder, Developer. Рабочее место продавца Mercado Libre: всё управление магазином в одном окне, удобнее кабинета самой площадки.
+- Latigo — Co-founder, Developer. Импорт из Китая на деньги инвесторов: товар выбирается по данным рынка, продажи идут на Mercado Libre, инвестор видит свою партию в кабинете.
+- ALTA Community — Consultant, Integrator, Developer. Глобальное сообщество русскоязычных предпринимателей, экспертов и инвесторов со своей конференцией LatAm Insights.
+- JET Powerbanks Argentina — Consultant, Integrator, Developer. Международная сеть шеринга пауэрбанков: станции в кафе, торговых центрах и клиниках. Запуск в Аргентине.
+- VR Arena — Consultant, Integrator. Парки виртуальной реальности в Буэнос-Айресе (теперь VR Parque): игры, дни рождения, корпоративы и франшиза.
+- PicadaRica — Founder. Своё производство премиального вяленого мяса в Буэнос-Айресе: свой бренд, своя сеть продавцов и точки продаж, в том числе в сетях.
 
 ## Условия
 
@@ -34,12 +34,12 @@ I build my own companies and consult for others. Everywhere I implement the same
 
 ## My projects
 
-- JET Powerbanks Argentina — Consultant, Integrator, Developer. International powerbank sharing, entering Argentina.
-- ALTA Community — Consultant, Integrator, Developer. A community of entrepreneurs, experts and investors.
-- VR Arena — Consultant, Integrator. A network of VR clubs in Buenos Aires: games, birthdays and corporate events.
-- Latigo — Co-founder, Developer. Imports from China, sold on Mercado Libre.
-- PilotaVenta — Founder, Developer. A Mercado Libre seller's workspace that replaces the platform's own panel.
-- PicadaRica — Founder. Premium beef jerky and its own sales network.
+- PilotaVenta — Founder, Developer. A Mercado Libre seller's workspace: running the whole store from one window, easier than the platform's own panel.
+- Latigo — Co-founder, Developer. Imports from China funded by investors: products are picked from market data, sold on Mercado Libre, and each investor follows their batch in a portal.
+- ALTA Community — Consultant, Integrator, Developer. A global community of Russian-speaking entrepreneurs, experts and investors, with its own LatAm Insights conference.
+- JET Powerbanks Argentina — Consultant, Integrator, Developer. An international powerbank-sharing network: stations in cafés, malls and clinics. Launching in Argentina.
+- VR Arena — Consultant, Integrator. Virtual reality parks in Buenos Aires (now VR Parque): games, birthdays, corporate events and a franchise.
+- PicadaRica — Founder. Its own premium beef jerky production in Buenos Aires: its own brand, its own sales network and points of sale, including chains.
 
 ## Terms
 
