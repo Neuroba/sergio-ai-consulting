@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-<script>(function(){var m=/[?&]lang=(es|en)\b/.exec(location.search);if(m)location.replace(m[1]+'/index.html'+location.hash)})();</script>
+<script>(function(){try{var q=/[?&]lang=(ru|es|en)\b/.exec(location.search),s=null;try{s=localStorage.getItem('lang')}catch(e){}if(q){s=q[1];try{localStorage.setItem('lang',s)}catch(e){}}if(/bot|crawl|spider|slurp|lighthouse|preview/i.test(navigator.userAgent))return;if(!s){var l=((navigator.languages&&navigator.languages[0])||navigator.language||'ru').toLowerCase();s=/^(ru|uk|be|kk)/.test(l)?'ru':/^es/.test(l)?'es':'en'}if(s!=='ru')location.replace(s+'/'+location.hash)}catch(e){}})();</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Sergio Zubov", "url": "https://neuroba.dev/", "image": "https://neuroba.dev/sergio.jpg", "jobTitle": "Consulting & Implementation", "description": "Консалтинг и внедрение: автоматизация процессов, организация работы команд, данные, CRM, боты, сайты и приложения. Свои компании: PilotaVenta и Latigo.", "address": {"@type": "PostalAddress", "addressLocality": "Buenos Aires", "addressCountry": "AR"}, "knowsLanguage": ["ru", "es", "en"], "sameAs": ["https://t.me/oxzuu", "https://www.linkedin.com/in/sergiozubov", "https://t.me/zsv_life"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чем это отличается от фрилансера или агентства?", "acceptedAnswer": {"@type": "Answer", "text": "Фрилансер делает задачу и уходит. Агентство ведёт проект через менеджера. Я работаю внутри команды: сижу в ваших чатах и отвечаю за то, чтобы в понедельник всё работало."}}, {"@type": "Question", "name": "Почему помесячно?", "acceptedAnswer": {"@type": "Answer", "text": "Система, на которой работает бизнес, не бывает готовой раз и навсегда. Меняются ниши, люди, площадки, и она меняется вместе с ними."}}, {"@type": "Question", "name": "Чьи код, доступы и данные?", "acceptedAnswer": {"@type": "Answer", "text": "Ваши. Репозиторий, сервер, аккаунты и база лежат в вашем контуре. Если расстанемся, всё останется у вас и продолжит работать."}}, {"@type": "Question", "name": "Берёте долю вместо денег?", "acceptedAnswer": {"@type": "Answer", "text": "Вместо денег нет. Поверх фикса да, когда уже видны цифры. Одно из моих партнёрств устроено именно так."}}, {"@type": "Question", "name": "Я не говорю по-испански. Это мешает?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Мы общаемся по-русски, а скрипты, сайт, бота и карточки для местных клиентов я делаю на аргентинском испанском."}}]}</script>
 <style>
@@ -140,12 +140,13 @@ input,textarea{caret-color:var(--ivory)}
   .hero-in{max-width:none;padding-block:0}
   .cue{display:none}
   .hero{padding-bottom:28px}
-  .stage{order:2;align-self:stretch;z-index:2;height:46vh;height:46svh;min-height:320px;background:var(--onyx)}
+  :root{--stg:max(46svh,320px)}
+  .stage{order:2;align-self:stretch;z-index:2;height:var(--stg);background:var(--onyx)}
   .stage::after{content:"";position:absolute;left:0;right:0;top:100%;height:32px;background:linear-gradient(var(--onyx),rgba(23,23,33,0));pointer-events:none}
   #scene{-webkit-mask-image:none;mask-image:none}
   .legend{left:0;bottom:2px;justify-content:flex-start;padding-left:max(18px,env(safe-area-inset-left,0px))}
-  .chapters{order:3;scroll-margin-top:calc(46svh - 72px)}
-  .step{scroll-margin-top:max(46svh,320px);max-width:none;min-height:46vh;min-height:46svh;padding-block:32px}
+  .chapters{order:3;scroll-margin-top:calc(var(--stg) - 72px)}
+  .step{scroll-margin-top:var(--stg);max-width:none;min-height:46vh;min-height:46svh;padding-block:32px}
   .step h2{font-size:1.75rem}
   .step p{font-size:1rem;margin-top:14px}
   .step .fact{font-size:.9375rem;margin-top:20px;padding-top:16px}
@@ -170,7 +171,7 @@ input,textarea{caret-color:var(--ivory)}
 [data-tx=swap] .story.live .step.on > p:nth-of-type(2){transition-delay:.2s}
 [data-tx=swap] .story.live .step.on > p:nth-of-type(3){transition-delay:.32s}
 @media (max-width:860px){
-  [data-tx=swap] .step{top:max(46svh,320px);height:calc((100svh - max(46svh,320px)) * .62);justify-content:flex-start;padding-block:22px 0}
+  [data-tx=swap] .step{top:var(--stg);height:calc(100svh - var(--stg));justify-content:flex-start;padding-block:20px 0;overflow:hidden}
   [data-tx=swap] .chapters{padding-bottom:0}
 }
 /* Компьютер (list): все заголовки слева, текущий раскрыт; сами блоки остаются пустой дорожкой для прокрутки */
@@ -537,7 +538,18 @@ html:not(.lowfx) .rail i{width:100%}
   .hero .avail{font-size:11px;padding:9px 14px}
 }
 @media (prefers-reduced-motion:reduce){.hero-name .w > span,.hero-in > *,.hero-ph{animation:none}}
-
+/* Телефон: текст блока помещается под сценой и на маленьком экране (30.11.2026: «слова друг на друга налезают») */
+@media (max-width:860px){
+  [data-tx=swap] .step h2{font-size:1.625rem;line-height:1.15}
+  [data-tx=swap] .step p{font-size:.9375rem;line-height:1.5;margin-top:10px}
+  [data-tx=swap] .step .fact{margin-top:12px}
+  [data-tx=swap] .step .tx-n{margin-bottom:10px}
+}
+@media (max-width:860px) and (max-height:700px){
+  :root{--stg:max(40svh,236px)}
+  [data-tx=swap] .step h2{font-size:1.375rem}
+  [data-tx=swap] .step p{font-size:.875rem;line-height:1.45}
+}
 </style>
 </head>
 <body>
@@ -549,7 +561,7 @@ html:not(.lowfx) .rail i{width:100%}
 <article class="co" id="vr" data-rise><span class="co-n">03</span><div class="co-main"><h3>VR Arena</h3><p class="co-line">Сеть VR-клубов в Буэнос-Айресе: игры, праздники и корпоративы.</p><p class="croles"><span class="crole consultant">Consultant</span><span class="crole integrator">Integrator</span></p></div><div class="stats"><div class="stat route"><b>VR-клубы · Arena Pro · корпоративы · франшиза</b></div></div><div class="co-foot"><p class="co-does"><span>Система продаж: каналы, CRM, воронки</span><span class="sep">·</span><span>ИИ-агент для WhatsApp и Instagram</span><span class="sep">·</span><span>Рассылка корпоративным клиентам</span><span class="sep">·</span><span>Нейросети на компьютерах клуба</span></p></div></article>
 <article class="co" id="latigo" data-rise><span class="co-n">04</span><div class="co-main"><h3>Latigo</h3><p class="co-line">Импорт из Китая и продажи на Mercado Libre.</p><p class="croles"><span class="crole cofounder">Co-founder</span><span class="crole developer">Developer</span></p></div><div class="stats"><div class="stat route"><b>Китай → Аргентина</b></div></div><div class="co-foot"><p class="co-does"><span>Аналитика спроса и подбор товара</span><span class="sep">·</span><span>Экономика партии и сверка поставщиков</span><span class="sep">·</span><span>Кабинеты инвесторов</span><span class="sep">·</span><span>Учёт договоров и расчётов</span></p></div></article>
 <article class="co" id="pilotaventa" data-rise><span class="co-n">05</span><div class="co-main"><h3>PilotaVenta</h3><p class="co-line">Рабочее место продавца Mercado Libre вместо кабинета самой площадки.</p><p class="croles"><span class="crole founder">Founder</span><span class="crole developer">Developer</span></p></div><div class="stats"><div class="stat route"><b>заказы · карточки · чат · деньги · команда</b></div><div class="stat"><b data-count="11" data-suf="">11</b><span>млн позиций каталога пройдено</span></div></div><div class="co-foot"><p class="co-does"><span>Продукт и разработка</span><span class="sep">·</span><span>Данные рынка и ИИ-помощник</span><span class="sep">·</span><span>Продажи и подключение магазинов</span></p><p class="co-links"><a href="https://pilotaventa.com" target="_blank" rel="noopener">pilotaventa.com<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p></div></article>
-<article class="co" id="picadarica" data-rise><span class="co-n">06</span><div class="co-main"><h3>PicadaRica</h3><p class="co-line">Премиальное вяленое мясо и своя сеть продавцов.</p><p class="croles"><span class="crole founder">Founder</span></p></div><div class="stats none"></div><div class="co-foot"><p class="co-does"><span>Производство и продажи</span><span class="sep">·</span><span>Бот учёта партий, склада и заказов</span><span class="sep">·</span><span>Сайт и каналы продаж</span></p><p class="co-links"><a href="https://neuroba.github.io/picadarica/" target="_blank" rel="noopener">neuroba.github.io/picadarica<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p></div></article></div></div></section>
+<article class="co" id="picadarica" data-rise><span class="co-n">06</span><div class="co-main"><h3>PicadaRica</h3><p class="co-line">Премиальное вяленое мясо и своя сеть продавцов.</p><p class="croles"><span class="crole founder">Founder</span></p></div><div class="stats none"></div><div class="co-foot"><p class="co-does"><span>Производство и продажи</span><span class="sep">·</span><span>Бот учёта партий, склада и заказов</span><span class="sep">·</span><span>Сайт и каналы продаж</span></p><p class="co-links"><a href="https://picadarica.neuroba.dev/" target="_blank" rel="noopener">picadarica.neuroba.dev<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p></div></article></div></div></section>
 <section class="sec" id="when"><div class="wrap"><h2 class="h2 big" data-rise><span class="w"><span style="--i:0">Когда</span></span> <span class="w"><span style="--i:1">меня</span></span> <span class="w hot"><span style="--i:2">зовут</span></span></h2><ol class="pains"><li class="pain" data-rise><span class="pn">01</span><div><h3><s>Продажи держатся на личке и памяти</s></h3><p class="pd">Кто кому писал и что обещал, знает только тот, кто писал. Человек уходит, и воронка уходит вместе с ним.</p><p class="fix">Одна база: видно, кто кому писал и что обещал.</p></div></li><li class="pain" data-rise><span class="pn">02</span><div><h3><s>Цифры считают руками раз в месяц</s></h3><p class="pd">Сколько компания заработала на товаре, клиенте или партии после всех издержек, сразу никто не скажет.</p><p class="fix">Дашборд считает сам, цифра видна в моменте.</p></div></li><li class="pain" data-rise><span class="pn">03</span><div><h3><s>Команда говорит по‑русски, рынок по‑испански</s></h3><p class="pd">Скрипты, сайт и переписка с клиентами нужны на аргентинском испанском.</p><p class="fix">Скрипты, сайт и бот говорят на аргентинском испанском.</p></div></li><li class="pain" data-rise><span class="pn">04</span><div><h3><s>Разработчик нужен, а отдел нанимать рано</s></h3><p class="pd">Фрилансер сделает кусок и пропадёт. Системе нужен человек, который останется и будет за неё отвечать.</p><p class="fix">Один человек строит систему и отвечает за неё.</p></div></li></ol></div></section>
 <section class="sec" id="how"><div class="wrap"><h2 class="h2 big" data-rise><span class="w"><span style="--i:0">Как</span></span> <span class="w"><span style="--i:1">я</span></span> <span class="w hot"><span style="--i:2">захожу</span></span> <span class="w"><span style="--i:3">в</span></span> <span class="w"><span style="--i:4">проект</span></span></h2><div class="track"><div class="rail"><i></i></div><ol class="tl"><li data-rise><span class="dot"></span><p class="k">30 минут</p><h3>Разговор на полчаса</h3><p>Вы рассказываете, что тормозит. Я прямо говорю, возьмусь ли и с чего начну.</p></li><li data-rise><span class="dot"></span><p class="k">1 месяц</p><h3>Первый месяц</h3><p>Разбираю процессы и ставлю то, что даст эффект раньше всего: CRM, бота, дашборд, сайт, приложение или новый порядок работы команды. К концу месяца этим уже пользуются.</p></li><li data-rise><span class="dot"></span><p class="k">каждую неделю</p><h3>Дальше</h3><p>Каждую неделю выходят доработки и приходит короткий отчёт. Остановиться можно в любой месяц.</p></li></ol></div></div></section>
 <section class="sec" id="terms"><div class="wrap"><h2 class="h2 big" data-rise><span class="w hot"><span style="--i:0">Условия</span></span></h2><p class="lead" data-rise>Работаю помесячно. Цена зависит от объёма. Код, доступы и данные остаются у вас.</p><div class="plans"><div class="plan" data-rise><h3>Одно направление</h3><p class="sum"><b data-count="1500">$1 500</b><small>в месяц</small></p><p>Одна система: CRM, бот, дашборд, сайт или приложение. Доработки каждую неделю, созвон раз в неделю.</p></div><div class="plan mid" data-rise><h3>Два-три направления</h3><p class="sum"><b data-count="2500">$2 500</b><small>в месяц</small></p><p>CRM, боты и дашборды в одной связке. Скрипты, сайт и тексты на испанском. Два созвона в неделю и чат с командой.</p></div><div class="plan" data-rise><h3>Весь технический контур</h3><p class="sum"><b data-count="4000">$4 000</b><small>в месяц</small></p><p>Техническая часть и все данные на мне. Кабинеты для партнёров и инвесторов. На связи с командой каждый день.</p></div></div><div class="share" data-rise><p>Партнёрство с долей возможно поверх фикса, когда цифры проекта уже видны.</p></div><p class="note">Минимального срока нет. Сервисы и подписки (хостинг, CRM, нейросети) оплачиваются отдельно, по факту.</p></div></section>
@@ -649,6 +661,11 @@ html:not(.lowfx) .rail i{width:100%}
 /* Шапка, вкладки с экранами, форма. Язык — отдельные страницы, словаря в браузере нет. */
 (function () {
   function all(sel, el) { return Array.prototype.slice.call((el || document).querySelectorAll(sel)); }
+
+  /* Выбор языка кнопкой запоминается: главная потом не перекидывает по языку браузера. */
+  all('.langs a').forEach(function (a) {
+    a.addEventListener('click', function () { try { localStorage.setItem('lang', a.getAttribute('lang')); } catch (e) {} });
+  });
 
   /* Шапка: прозрачная над первым экраном, матовая после прокрутки. */
   var nav = document.querySelector('.nav');
@@ -1426,6 +1443,36 @@ html:not(.lowfx) .rail i{width:100%}
     wheelLock = true; jumpAt = now;
     jump(next);
   }, { passive: false });
+
+  /* Палец на телефоне: пока сцена прилипла к верху экрана, свайп не прокручивает страницу, а переключает
+     ровно один блок (Сергей 30.11.2026: «где анимация, там неконтролируемо перелистывается от пальцев»).
+     Вверх с первого блока — к первому экрану, вниз с последнего — к проектам; дальше прокрутка обычная.
+     Нажатия на подписи и ссылки работают: гасится только движение пальца. */
+  var touchY = null, touching = false, touchAt = 0;
+  function stuck() {
+    if (!small) return false;
+    var sr = stage.getBoundingClientRect(), rb = story.getBoundingClientRect();
+    return sr.top <= 1 && rb.bottom > window.innerHeight * 0.75;
+  }
+  window.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1) { touching = false; return; }
+    touching = stuck(); touchY = e.touches[0].clientY;
+  }, { passive: true });
+  window.addEventListener('touchmove', function (e) { if (touching) e.preventDefault(); }, { passive: false });
+  window.addEventListener('touchend', function (e) {
+    if (!touching || touchY === null) return;
+    touching = false;
+    var dy = touchY - e.changedTouches[0].clientY, now = performance.now();
+    touchY = null;
+    if (Math.abs(dy) < 28 || now - touchAt < 380) return;
+    touchAt = now;
+    var next = idx + (dy > 0 ? 1 : -1);
+    if (next >= blocks.length) {
+      /* за последним блоком — к следующему разделу */
+      var after = story.getBoundingClientRect().bottom + window.scrollY - stage.offsetHeight * 0.35;
+      window.scrollTo({ top: after, behavior: mq.matches ? 'auto' : 'smooth' });
+    } else jump(Math.max(0, next));
+  }, { passive: true });
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('pointermove', function (e) {
     if (e.pointerType === 'touch' || !visible) return;
