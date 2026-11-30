@@ -1,3 +1,9 @@
 # Local Netlify folder
 .netlify
 .netlify
+
+# рабочие файлы дизайна — не публикуем
+.impeccable
+
+# внутренние заметки сайта — не публикуем
+SITE.md

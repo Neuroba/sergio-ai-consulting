@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sergio Zubov — consulting and implementation. Founder of PilotaVenta, Co-founder of Latigo</title>
+<meta name="description" content="Consulting and implementation: process automation, team organisation, data, CRMs, bots, websites and apps. Own companies: PilotaVenta and Latigo.">
+<link rel="canonical" href="https://neuroba.dev/en/">
+<link rel="alternate" hreflang="ru" href="https://neuroba.dev/">
+<link rel="alternate" hreflang="es" href="https://neuroba.dev/es/">
+<link rel="alternate" hreflang="en" href="https://neuroba.dev/en/">
+<link rel="alternate" hreflang="x-default" href="https://neuroba.dev/">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Sergio Zubov — consulting and implementation. Founder of PilotaVenta, Co-founder of Latigo">
+<meta property="og:description" content="Consulting and implementation: process automation, team organisation, data, CRMs, bots, websites and apps. Own companies: PilotaVenta and Latigo.">
+<meta property="og:url" content="https://neuroba.dev/en/">
+<meta property="og:image" content="https://neuroba.dev/sergio.jpg">
+<meta name="theme-color" content="#171721">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171721'/%3E%3Ccircle cx='22' cy='24' r='4' fill='%23ededf3'/%3E%3Ccircle cx='42' cy='20' r='3' fill='%23ededf3'/%3E%3Ccircle cx='32' cy='40' r='5' fill='%235266eb'/%3E%3Ccircle cx='46' cy='44' r='2.5' fill='%23ededf3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Sergio Zubov", "url": "https://neuroba.dev/en/", "image": "https://neuroba.dev/sergio.jpg", "jobTitle": "Consulting & Implementation", "description": "Consulting and implementation: process automation, team organisation, data, CRMs, bots, websites and apps. Own companies: PilotaVenta and Latigo.", "address": {"@type": "PostalAddress", "addressLocality": "Buenos Aires", "addressCountry": "AR"}, "knowsLanguage": ["ru", "es", "en"], "sameAs": ["https://t.me/oxzuu", "https://www.linkedin.com/in/sergiozubov", "https://t.me/zsv_life"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is this different from a freelancer or an agency?", "acceptedAnswer": {"@type": "Answer", "text": "A freelancer does the task and leaves. An agency runs the project through a manager. I work inside the team: I sit in your chats and answer for everything working on Monday."}}, {"@type": "Question", "name": "Why month to month?", "acceptedAnswer": {"@type": "Answer", "text": "The system a business runs on is never finished once and for all. Niches, people and platforms change, and the system changes with them."}}, {"@type": "Question", "name": "Who owns the code, access and data?", "acceptedAnswer": {"@type": "Answer", "text": "You do. The repository, server, accounts and database live on your side. If we part ways, everything stays with you and keeps working."}}, {"@type": "Question", "name": "Do you take a share instead of money?", "acceptedAnswer": {"@type": "Answer", "text": "Instead of money, no. On top of a fixed fee, yes, once the numbers are visible. One of my partnerships works exactly that way."}}, {"@type": "Question", "name": "I don't speak Spanish. Is that a problem?", "acceptedAnswer": {"@type": "Answer", "text": "No. We talk in Russian, and the scripts, the website, the bot and the listings for local clients I write in Argentine Spanish."}}]}</script>
+<style>
+/* Sergio Zubov — «синий час»: оникс, графитовые плоскости, слоновая кость и один кобальт на главном действии.
+   Раскладка: одна сетка из 12 колонок на 1200 px; сцена первого экрана — единственный громкий жест, остальное тихо. */
+:root{
+  --onyx:#171721; --graphite:#1e1e2a; --obsidian:#272735; --obsidian-h:#31313f; --slate:#70707d;
+  --ivory:#ededf3; --ash:#c3c3cc; --dim:#9a9aa8; --cobalt:#5266eb; --cobalt-h:#4558df;
+  --hair:rgba(226,227,237,.11); --hair2:rgba(226,227,237,.22);
+  --display:"Geologica",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --body:"Geologica",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --r-card:12px; --r-pill:32px; --r-nav:40px; --w:1200px; --col:8.333%; --nav:72px;
+  --ease:cubic-bezier(.23,1,.32,1);
+  color-scheme:dark;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:96px;scrollbar-color:#3a3a4a var(--onyx);background:var(--onyx)}
+body{margin:0;background:var(--onyx);color:var(--ash);font:350 16px/1.55 var(--body);letter-spacing:.005em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+p{margin:0}
+a{color:var(--ivory);text-decoration-color:var(--hair2);text-decoration-thickness:1px;text-underline-offset:4px;transition:text-decoration-color .18s var(--ease)}
+a:hover{text-decoration-color:var(--ivory)}
+h1,h2,h3,h4{font-family:var(--display);font-weight:480;color:var(--ivory);margin:0;letter-spacing:.01em;text-wrap:balance}
+button,input,textarea{font:inherit;color:inherit}
+::selection{background:rgba(82,102,235,.55);color:#fff}
+:focus-visible{outline:2px solid var(--ivory);outline-offset:3px}
+input,textarea{caret-color:var(--ivory)}
+[hidden]{display:none!important}
+
+.wrap{max-width:var(--w);margin-inline:auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+.sec{padding-block:clamp(48px,5.6vw,80px)}
+.h2{font-size:clamp(1.875rem,2.4vw + 1rem,2.625rem);line-height:1.15}
+.lead{font-size:1.125rem;line-height:1.5;max-width:60ch;margin-top:20px}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:var(--col);row-gap:40px;align-items:start}
+@media (max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+
+/* ── Кнопки ── */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 24px;border-radius:var(--r-pill);border:1px solid transparent;font:420 16px/1 var(--body);text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .18s var(--ease),border-color .18s var(--ease),transform .16s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn.pri{background:var(--cobalt);color:#fff}
+.btn.ghost{border-color:var(--ivory);color:var(--ivory);background:transparent}
+.btn.sm{height:40px;padding:0 18px;font-size:14px}
+.btn svg{width:14px;height:14px;flex:none}
+@media (hover:hover){
+  .btn.pri:hover{background:var(--cobalt-h)}
+  .btn.ghost:hover{background:rgba(237,237,243,.08)}
+}
+
+/* ── Шапка ── */
+.nav{position:sticky;top:0;z-index:50;transition:background-color .25s var(--ease),border-color .25s var(--ease);border-bottom:1px solid transparent}
+.nav.stuck{background:rgba(23,23,33,.76);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-bottom-color:var(--hair)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:var(--nav)}
+.brand{font:480 1.125rem/1 var(--display);letter-spacing:.01em;color:var(--ivory);text-decoration:none;white-space:nowrap;transition:opacity .25s var(--ease),visibility .25s}
+.nav:not(.stuck) .brand{opacity:0;visibility:hidden}
+.nav-links{display:flex;gap:4px}
+.nav-links a,.langs a{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:var(--r-nav);font-size:15px;color:var(--ivory);text-decoration:none;transition:background-color .18s var(--ease)}
+.nav-tools{display:flex;align-items:center;gap:12px}
+.langs{display:flex;gap:2px}
+.langs a{padding:0 12px;font-size:13px;color:var(--dim)}
+.langs a[aria-current]{background:var(--obsidian);color:var(--ivory)}
+@media (hover:hover){.nav-links a:hover,.langs a:hover{background:rgba(237,237,243,.07)}}
+@media (max-width:980px){.nav-links{display:none}}
+@media (max-width:480px){:root{--nav:64px}.nav .wrap{gap:8px}.brand{font-size:1rem}.langs a{padding:0 9px;height:36px}.nav .btn.sm{padding:0 14px}}
+@media (max-width:380px){.brand{display:none}.nav-tools{margin-left:auto}.langs a{padding:0 8px}}
+
+/* ── Первый экран и рассказ: сцена закреплена, листается текст ── */
+.story{position:relative;overflow-x:clip;margin-top:calc(-1*var(--nav));display:grid;grid-template-columns:minmax(0,1fr)}
+.story > .hero{grid-area:1/1}
+.story > .chapters{grid-area:2/1}
+.stage{grid-area:1/1/3/2;align-self:start;position:sticky;top:0;z-index:0;height:100vh;height:100svh;
+  background:radial-gradient(1000px 620px at 70% 46%,rgba(82,102,235,.14),transparent 62%),var(--onyx)}
+#scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.16) 0,rgba(0,0,0,.16) 30%,#000 52%);mask-image:linear-gradient(90deg,rgba(0,0,0,.16) 0,rgba(0,0,0,.16) 30%,#000 52%)}
+.story > .wrap{position:relative;z-index:1;width:100%}
+
+.hero{min-height:100vh;min-height:100svh;padding-top:var(--nav);display:grid;grid-template-rows:1fr auto;align-items:center}
+.hero-in{max-width:58.333%;padding-block:clamp(24px,4vh,56px)}
+.role{font:420 clamp(1.125rem,1.2vw + .6rem,1.3125rem)/1.35 var(--display);color:var(--ivory);letter-spacing:.01em;margin-top:24px}
+.hero .lead{max-width:50ch;margin-top:16px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.cue{display:flex;align-items:center;gap:10px;min-height:44px;margin-bottom:24px;max-width:41.667%;font-size:14px;line-height:1.4;color:var(--ash)}
+.cue svg{flex:none;width:14px;height:14px;color:var(--ivory)}
+
+.step{scroll-margin-top:7vh;min-height:62vh;max-width:41.667%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:48px}
+.step h2{font-size:clamp(1.875rem,2.4vw + 1rem,2.625rem);line-height:1.15}
+.step p{margin-top:20px;font-size:1.125rem;line-height:1.5}
+.step .fact{margin-top:28px;padding-top:20px;border-top:1px solid var(--hair2);font-size:1rem;line-height:1.5;color:var(--ivory);align-self:stretch}
+.more{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:12px;font-size:15px}
+.more svg{width:14px;height:14px;transition:transform .18s var(--ease)}
+@media (hover:hover){.more:hover svg{transform:translateX(3px)}}
+/* Пока блок не дошёл до своей формы, он приглушён. Без скрипта все блоки видны сразу. */
+.story.live .step{transition:opacity .36s var(--ease)}
+.story.live .step:not(.on){opacity:.3}
+
+.legend{position:absolute;z-index:2;left:40%;right:0;bottom:16px;display:flex;justify-content:center;align-items:flex-end;gap:2px;padding-inline:24px}
+.legend button{display:flex;flex-direction:column;gap:10px;min-height:44px;padding:8px 10px;border:0;background:none;cursor:pointer;color:var(--dim);font-size:13px;line-height:1.2;white-space:nowrap;text-align:left;transition:color .18s var(--ease)}
+.legend i{display:block;width:100%;min-width:24px;height:2px;border-radius:2px;background:var(--slate);transform-origin:50% 50%;transition:background-color .3s var(--ease),transform .3s var(--ease)}
+.legend button[aria-pressed="true"]{color:var(--ivory)}
+.legend button[aria-pressed="true"] i{background:var(--ivory)}
+@media (hover:hover){.legend button:hover{color:var(--ivory)}}
+#scene-cap{display:none;margin-left:10px;font-size:14px;line-height:44px;color:var(--ivory);transition:opacity .22s var(--ease),filter .22s var(--ease)}
+#scene-cap.out{opacity:0;filter:blur(3px)}
+/* Узко: названия не помещаются в ряд — остаются штрихи и название текущей формы. */
+@media (max-width:1099px){
+  .legend{gap:0}
+  .legend button{width:28px;padding:0;justify-content:center;align-items:center}
+  .legend span{display:none}
+  .legend i{width:24px;min-width:0;transform:scaleX(.5)}
+  .legend button[aria-pressed="true"] i{transform:none}
+  #scene-cap{display:block}
+}
+@media (max-width:860px){
+  .story{display:flex;flex-direction:column}
+  .hero{order:1;display:block;min-height:0;padding-top:calc(var(--nav) + 16px)}
+  .hero-in{max-width:none;padding-block:0}
+  .cue{display:none}
+  .hero{padding-bottom:28px}
+  .stage{order:2;align-self:stretch;z-index:2;height:46vh;height:46svh;min-height:320px;background:var(--onyx)}
+  .stage::after{content:"";position:absolute;left:0;right:0;top:100%;height:32px;background:linear-gradient(var(--onyx),rgba(23,23,33,0));pointer-events:none}
+  #scene{-webkit-mask-image:none;mask-image:none}
+  .legend{left:0;bottom:2px;justify-content:flex-start;padding-left:max(18px,env(safe-area-inset-left,0px))}
+  .chapters{order:3;scroll-margin-top:calc(46svh - 72px)}
+  .step{scroll-margin-top:max(46svh,320px);max-width:none;min-height:46vh;min-height:46svh;padding-block:32px}
+  .step h2{font-size:1.75rem}
+  .step p{font-size:1rem;margin-top:14px}
+  .step .fact{font-size:.9375rem;margin-top:20px;padding-top:16px}
+}
+
+/* ── Смена текста рядом со сценой (textfx.js): на компьютере список, на телефоне текст на месте ── */
+.step .tx-n{margin:0 0 18px;font-size:14px;line-height:1.4;color:var(--dim);font-variant-numeric:tabular-nums}
+.tx-n b{font-weight:500;color:var(--ivory)}
+[data-tx] .step .w{display:inline-block}
+[data-tx=swap] .step h2 .w{overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
+[data-tx=swap] .step h2 .w > span{display:inline-block}
+/* Телефон (swap): блоки прилипают под сценой друг на друга, виден только текущий */
+[data-tx=swap] .step{position:sticky;top:20vh;height:60vh;min-height:0;padding-block:0}
+[data-tx=swap] .story.live .step{transition:opacity .45s var(--ease)}
+[data-tx=swap] .story.live .step:not(.on){opacity:0;pointer-events:none;transition-duration:.3s}
+[data-tx=swap] .story.live .step h2 .w > span{transform:translateY(110%);transition:transform .8s var(--ease) calc(var(--i) * 40ms)}
+[data-tx=swap] .story.live .step.on h2 .w > span{transform:none}
+[data-tx=swap] .story.live .step.past h2 .w > span{transform:translateY(-110%);transition-duration:.5s;transition-delay:calc(var(--i) * 18ms)}
+[data-tx=swap] .story.live .step > p{opacity:0;transform:translateY(16px);transition:opacity .5s var(--ease),transform .7s var(--ease)}
+[data-tx=swap] .story.live .step.past > p{transform:translateY(-12px)}
+[data-tx=swap] .story.live .step.on > p{opacity:1;transform:none}
+[data-tx=swap] .story.live .step.on > p:nth-of-type(2){transition-delay:.2s}
+[data-tx=swap] .story.live .step.on > p:nth-of-type(3){transition-delay:.32s}
+@media (max-width:860px){
+  [data-tx=swap] .step{top:max(46svh,320px);height:calc((100svh - max(46svh,320px)) * .62);justify-content:flex-start;padding-block:22px 0}
+  [data-tx=swap] .chapters{padding-bottom:0}
+}
+/* Компьютер (list): все заголовки слева, текущий раскрыт; сами блоки остаются пустой дорожкой для прокрутки */
+[data-tx=list] .story.live .step{visibility:hidden}
+/* запас после последнего блока: пока он открыт, сцена и список не уезжают вверх */
+[data-tx=list] .chapters{padding-bottom:42vh}
+.tx-wrap{grid-area:2/1;z-index:2;pointer-events:none}
+.tx-list{position:sticky;top:0;height:100vh;height:100svh;max-width:41.667%;margin:0;padding:var(--nav) 0 32px;list-style:none;display:flex;flex-direction:column;justify-content:center;pointer-events:auto}
+.tx-list li{border-top:1px solid var(--hair)}
+.tx-list h2{margin:0;font:inherit;letter-spacing:inherit}
+.tx-list li:last-child{border-bottom:1px solid var(--hair)}
+.tx-list button{display:flex;align-items:baseline;gap:16px;width:100%;min-height:56px;padding:14px 0;border:0;background:none;cursor:pointer;text-align:left;font:480 1.3125rem/1.25 var(--display);letter-spacing:.01em;color:var(--dim);transition:color .3s var(--ease)}
+.tx-i{flex:none;width:28px;font:400 14px/1 var(--body);color:var(--slate);font-variant-numeric:tabular-nums;transition:color .3s var(--ease)}
+.tx-list li.on button{color:var(--ivory)}
+.tx-list li.on .tx-i{color:var(--ivory)}
+@media (hover:hover){.tx-list button:hover{color:var(--ivory)}}
+.tx-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--ease)}
+.tx-b > div{overflow:hidden;padding-left:44px;opacity:0;transition:opacity .35s var(--ease)}
+.tx-list li.on .tx-b{grid-template-rows:1fr}
+.tx-list li.on .tx-b > div{opacity:1;transition-delay:.15s}
+.tx-b p{margin:0 0 12px;font-size:1rem;line-height:1.5}
+.tx-b p.fact{color:var(--ivory);margin-bottom:20px}
+@media (prefers-reduced-motion:reduce){
+  [data-tx] .story.live .step *, .tx-b, .tx-b > div{transition:none!important}
+}
+
+/* ── Послужной список ── */
+.grp{font:400 14px/1.3 var(--body);color:var(--dim);letter-spacing:0;margin:64px 0 12px}
+.grp.first{margin-top:clamp(36px,4vw,56px)}
+details.row{border-top:1px solid var(--hair);scroll-margin-top:84px}
+details.row.last{border-bottom:1px solid var(--hair)}
+details.row > summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,4fr) minmax(0,5fr) 40px;column-gap:24px;align-items:start;padding:26px 0}
+details.row > summary::-webkit-details-marker{display:none}
+.when{font-size:14px;line-height:1.5;color:var(--dim);font-variant-numeric:tabular-nums;padding-top:4px}
+.who b{display:block;font:480 1.3125rem/1.25 var(--display);color:var(--ivory);letter-spacing:.01em}
+.who i{display:block;font-style:normal;font-size:14px;line-height:1.4;color:var(--ash);margin-top:6px}
+.what{font-size:16px;line-height:1.5;color:var(--ash);padding-top:2px}
+.tog{justify-self:end;width:40px;height:40px;border-radius:50%;background:var(--obsidian);display:grid;place-items:center;color:var(--ivory);transition:background-color .18s var(--ease),transform .3s var(--ease)}
+.tog svg{width:14px;height:14px}
+details.row[open] > summary .tog{transform:rotate(45deg)}
+@media (hover:hover){details.row > summary:hover .tog{background:var(--obsidian-h)}}
+@supports (interpolate-size:allow-keywords){
+  :root{interpolate-size:allow-keywords}
+  details.row::details-content{height:0;overflow:clip;transition:height .34s var(--ease),content-visibility .34s allow-discrete}
+  details.row[open]::details-content{height:auto}
+}
+@media (max-width:860px){
+  details.row > summary{grid-template-columns:minmax(0,1fr) 40px;row-gap:8px}
+  .when,.who,.what{grid-column:1}
+  .tog{grid-column:2;grid-row:1 / span 2}
+}
+
+.row-body{display:grid;row-gap:40px;padding:8px 0 64px}
+.case-top{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);column-gap:var(--col);row-gap:28px;align-items:start}
+.case-top h3{font-size:clamp(1.5rem,1vw + 1.2rem,1.75rem);line-height:1.2;letter-spacing:.015em}
+.case-top p{margin-top:16px;line-height:1.6;max-width:64ch}
+.facts{list-style:none;margin:0;padding:0}
+.facts li{padding:14px 0;border-top:1px solid var(--hair);color:var(--ivory);font-size:15px;line-height:1.45}
+.facts li:first-child{border-top:0;padding-top:6px}
+.label{font:400 14px/1.3 var(--body);color:var(--dim);letter-spacing:0;margin:0 0 16px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ba > div{background:var(--graphite);border-radius:var(--r-card);padding:32px}
+.ba .after .label{color:var(--ivory)}
+.ba ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ba li{position:relative;padding-left:26px;font-size:15px;line-height:1.5}
+.ba .before li{color:var(--dim)}
+.ba .before li::before{content:"";position:absolute;left:2px;top:.75em;width:10px;height:1px;background:var(--slate)}
+.ba .after li{color:var(--ivory)}
+.ba .after li::before{content:"";position:absolute;left:3px;top:.42em;width:9px;height:5px;border-left:1.5px solid var(--ivory);border-bottom:1.5px solid var(--ivory);transform:rotate(-45deg)}
+.flow ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;counter-reset:f}
+.flow li{counter-increment:f;display:inline-flex;align-items:center;gap:10px;min-height:40px;padding:6px 16px 6px 8px;border-radius:var(--r-nav);background:var(--obsidian);color:var(--ivory);font-size:14px;line-height:1.3}
+.flow li::before{content:counter(f);flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--onyx);color:var(--ash);font-size:12px;font-variant-numeric:tabular-nums}
+.built ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:var(--col)}
+.built li{padding:16px 0;border-top:1px solid var(--hair);font-size:15px;line-height:1.5}
+.hint{font-size:13px;color:var(--dim);margin:0 0 12px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button{height:40px;padding:0 18px;border-radius:var(--r-nav);border:1px solid var(--hair2);background:transparent;color:var(--ash);font-size:14px;cursor:pointer;transition:background-color .18s var(--ease),border-color .18s var(--ease),color .18s var(--ease),transform .16s var(--ease)}
+.tabs button:active{transform:scale(.97)}
+.tabs button[aria-selected="true"]{background:var(--ivory);border-color:var(--ivory);color:var(--onyx)}
+@media (hover:hover){.tabs button:not([aria-selected="true"]):hover{border-color:var(--ivory);color:var(--ivory)}}
+.shot-grid{display:grid;grid-template-columns:minmax(0,1fr) 208px;gap:32px;align-items:start}
+.shot-grid.solo{grid-template-columns:minmax(0,1fr)}
+.frame{border-radius:var(--r-card);overflow:hidden;background:var(--graphite)}
+.frame .bar{display:flex;align-items:center;gap:6px;height:40px;padding:0 16px}
+.frame .bar i{width:8px;height:8px;border-radius:50%;background:#3a3a49}
+.frame .bar span{margin-left:10px;font-size:12.5px;color:var(--dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.frame a{display:block;cursor:zoom-in}
+.frame img{width:100%}
+.cap-text{font-size:14px;line-height:1.5;color:var(--dim);margin-top:12px;max-width:80ch}
+.phone{border:solid var(--obsidian);border-width:14px 6px 10px;border-radius:28px;overflow:hidden;background:var(--obsidian)}
+.phone img{width:100%}
+.note{font-size:14px;color:var(--dim)}
+.bridge{font:400 clamp(1.125rem,.6vw + 1rem,1.3125rem)/1.4 var(--display);color:var(--ivory);letter-spacing:.005em;max-width:46ch}
+.case-foot{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;padding-top:24px;border-top:1px solid var(--hair)}
+.case-foot p{font-size:14px;line-height:1.5;max-width:70ch}
+@media (max-width:860px){
+  .case-top,.ba,.built ul,.shot-grid{grid-template-columns:minmax(0,1fr)}
+  .ba > div{padding:24px}
+  .phone{max-width:208px}
+}
+
+/* ── Контакт ── */
+
+.contact .about{margin-top:32px;display:grid;gap:14px;max-width:54ch;font-size:15px}
+.direct{margin-top:32px}
+.direct ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px}
+
+.form .f{margin-bottom:18px}
+.form label.l,.form .l{display:block;font-size:14px;color:var(--ash);margin-bottom:8px}
+.form input[type=text],.form textarea{width:100%;font-size:16px;line-height:1.5;color:var(--ivory);background:transparent;border:1px solid var(--hair2);border-radius:var(--r-pill);padding:12px 20px;outline:none;transition:border-color .18s var(--ease),box-shadow .18s var(--ease)}
+.form textarea{border-radius:20px;resize:vertical;min-height:84px;display:block}
+.form input[type=text]:focus,.form textarea:focus{border-color:var(--ivory);box-shadow:0 0 0 3px rgba(237,237,243,.14)}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative;display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:var(--r-nav);border:1px solid var(--hair2);font-size:14px;color:var(--ash);cursor:pointer;transition:background-color .18s var(--ease),border-color .18s var(--ease),color .18s var(--ease)}
+.opts input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opts label:has(input:checked){background:var(--ivory);border-color:var(--ivory);color:var(--onyx)}
+.opts label:has(input:focus-visible){outline:2px solid var(--ivory);outline-offset:3px}
+.form .btn{width:100%;height:52px;margin-top:8px}
+.ok h3{font-size:1.5rem}
+.ok p{margin-top:10px}
+
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important}
+}
+
+/* ── Фон: жидкий градиент (bgfx.js; решение Сергея 30.11.2026, образец monopo.vn) ──
+   Холст лежит под всей страницей; без WebGL класса bgfx нет и фон остаётся сплошным ониксом.
+   На компьютере сцена прозрачная, за точками только лёгкое затемнение, чтобы картины читались.
+   На телефоне сцена над текстом непрозрачная: текст уходит под неё при прокрутке. */
+#bgfx{position:fixed;inset:0;z-index:-1;display:block;width:100%;height:100%;pointer-events:none}
+.bgfx body{background:transparent}
+@media (min-width:861px){.bgfx .stage{background:radial-gradient(900px 620px at 70% 48%,rgba(23,23,33,.6),rgba(23,23,33,0) 72%)}}
+/* телефон: сцена — матовое стекло поверх градиента, текст под ней размыт и притушен */
+@media (max-width:860px){
+  .bgfx .stage{background:rgba(20,20,32,.8);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+  .bgfx .stage::after{background:linear-gradient(rgba(20,20,32,.8),rgba(20,20,32,0))}
+}
+
+/* ══ Низ страницы (30.11.2026: «слишком всё просто, ничего не выделяется… поработаем над концептом каждого блока,
+   каждой буквы, шрифта»). Заголовки разделов крупные, главное слово — переливом цветов сцены; цифры и подписи —
+   моноширинным JetBrains Mono; карточки — матовое стекло поверх сияния. Движение — lowfx.js. ══ */
+:root{
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --glass:rgba(26,26,38,.6); --edge:rgba(237,237,243,.09);
+  --mint:#4ad49e; --amber:#f8ba4c; --coral:#fa7060; --violet:#aa8cfa; --sky:#54bef4; --cob2:#6880ff;
+  --grad:linear-gradient(100deg,#7d8cff 0%,#aa8cfa 48%,#54bef4 100%);
+}
+.sec{padding-block:clamp(72px,9vw,136px)}
+.sec .lead{font-size:clamp(1.0625rem,.4vw + 1rem,1.25rem);line-height:1.55;max-width:54ch;margin-top:24px}
+
+/* Заголовок раздела */
+.big{font-size:clamp(2.5rem,5vw + .5rem,5rem);line-height:1.02;letter-spacing:-.028em;font-weight:520;max-width:15ch}
+.big .w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .12em .14em 0;margin:0 -.12em -.14em 0}
+.big .w > span{display:inline-block}
+.big .hot > span{padding:0 .1em .12em 0;margin:0 -.1em -.12em 0;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lowfx .big .w > span{transform:translateY(108%);transition:transform 1s var(--ease) calc(var(--i) * 70ms)}
+.lowfx .big.in .w > span{transform:none}
+.lowfx [data-rise]:not(.big){opacity:0;transform:translateY(32px);transition:opacity .8s var(--ease),transform 1s var(--ease)}
+.lowfx [data-rise].in:not(.big){opacity:1;transform:none}
+
+.grp{font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--dim);margin:64px 0 16px}
+.grp.first{margin-top:clamp(40px,5vw,64px)}
+.label{font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--dim);margin:0 0 14px}
+
+/* ── Где я работаю: индекс компаний (30.11.2026, вместо стеклянных карточек с абзацами) ──
+   Строка: номер · огромное название, строка о компании и роль · цифры масштаба; ниже «что делаю» одной строкой
+   и ссылки. При наведении сверху пробегает переливная линия, название окрашивается. */
+.cos{border-top:1px solid var(--edge);margin-top:clamp(40px,5vw,64px)}
+.co{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr) minmax(0,1.05fr);grid-template-areas:"n main stats" "n foot foot";
+  column-gap:clamp(20px,3vw,48px);row-gap:22px;align-items:start;padding:clamp(28px,3.4vw,48px) 0;border-bottom:1px solid var(--edge);scroll-margin-top:96px}
+.co::before{content:"";position:absolute;left:0;right:0;top:-1px;height:1px;background:var(--grad);transform:scaleX(0);transform-origin:0 50%;transition:transform .7s var(--ease)}
+@media (hover:hover){.co:hover::before{transform:scaleX(1)}.co:hover h3{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}}
+.co-n{grid-area:n;font:500 13px/1 var(--mono);letter-spacing:.06em;color:var(--slate);padding-top:.9em}
+.co-main{grid-area:main}
+.co h3{font:540 clamp(2.25rem,3.6vw + .6rem,4.25rem)/1 var(--display);letter-spacing:-.04em;color:var(--ivory);transition:color .3s var(--ease)}
+.co-line{margin:14px 0 0;font-size:clamp(1rem,.3vw + .9rem,1.125rem);line-height:1.45;color:var(--ash);max-width:38ch}
+.crole{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:8px 13px;border-radius:999px;font:500 11.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.09em;border:1px solid}
+.crole::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.crole.cons{color:#a3adff;border-color:rgba(104,128,255,.45);background:rgba(104,128,255,.12)}
+/* Участие в проекте — несколько меток (Сергей 30.11.2026: «проект и моё там участие: фаундер, консультант, внедритель, разработчик») */
+.croles{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.croles .crole{margin:0}
+.crole.founder{color:var(--mint);border-color:rgba(74,212,158,.42);background:rgba(74,212,158,.1)}
+.crole.cofounder{color:var(--amber);border-color:rgba(248,186,76,.42);background:rgba(248,186,76,.1)}
+.crole.consultant{color:#a3adff;border-color:rgba(104,128,255,.45);background:rgba(104,128,255,.12)}
+.crole.integrator{color:var(--violet);border-color:rgba(170,140,250,.42);background:rgba(170,140,250,.1)}
+.crole.developer{color:var(--sky);border-color:rgba(84,190,244,.42);background:rgba(84,190,244,.1)}
+.crole.cof{color:var(--amber);border-color:rgba(248,186,76,.42);background:rgba(248,186,76,.1)}
+.crole.own{color:var(--mint);border-color:rgba(74,212,158,.42);background:rgba(74,212,158,.1)}
+.stats{grid-area:stats;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-self:center}
+.stat b{display:block;font:300 clamp(1.75rem,2vw + .5rem,3rem)/1 var(--display);letter-spacing:-.04em;color:var(--ivory);font-variant-numeric:tabular-nums;white-space:nowrap}
+.stat span{display:block;margin-top:10px;font:400 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
+.stat.route{grid-column:1 / -1}
+#vr .stat.route b,#pilotaventa .stat.route b{font-size:clamp(1.25rem,1.4vw + .6rem,1.875rem);line-height:1.25}
+.stat.route b{font-size:clamp(1.75rem,2.4vw + .6rem,3rem);font-weight:400;letter-spacing:-.025em;white-space:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.co-foot{grid-area:foot;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 32px}
+.co-does{margin:0;font:400 12px/1.75 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--dim);max-width:80ch}
+.co-does .sep{margin:0 10px;color:var(--violet)}
+.co-links{display:flex;flex-wrap:wrap;gap:0 22px;margin:0;font:400 13px/1 var(--mono)}
+.co-links a{display:inline-flex;align-items:center;gap:6px;min-height:40px;color:var(--ivory)}
+.co-links svg{width:12px;height:12px;flex:none;transition:transform .2s var(--ease)}
+@media (hover:hover){.co-links a:hover svg{transform:translate(2px,-2px)}}
+.co.small h3{font-size:clamp(1.75rem,2.2vw + .6rem,2.75rem)}
+.co.small .stats.none{display:none}
+.co.small{grid-template-areas:"n main main" "n foot foot"}
+@media (max-width:860px){
+  .co{grid-template-columns:minmax(0,1fr);grid-template-areas:"n" "main" "stats" "foot";row-gap:16px}
+  .co-n{padding-top:0}
+  .co.small{grid-template-areas:"n" "main" "foot"}
+  .stats{gap:12px}
+  .stat b{font-size:clamp(1.375rem,6.4vw,2rem)}
+  .stat span{font-size:10px}
+  .co-foot{flex-direction:column;align-items:flex-start;gap:4px}
+}
+
+/* ── Когда меня зовут: проблема → решение ── */
+.pains{list-style:none;margin:clamp(40px,5vw,72px) 0 0;padding:0;border-top:1px solid var(--edge)}
+.pain{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:24px;padding:clamp(28px,3.4vw,48px) 0;border-bottom:1px solid var(--edge)}
+.pn{font:500 13px/1 var(--mono);color:var(--slate);letter-spacing:.06em;padding-top:.9em}
+.pain h3{font:500 clamp(1.625rem,2.6vw + .6rem,3rem)/1.1 var(--display);letter-spacing:-.022em;color:var(--ivory);max-width:22ch}
+.pain s{text-decoration:none;background:linear-gradient(var(--coral),var(--coral)) 0 56%/0% 3px no-repeat;transition:background-size 1s var(--ease),color .7s var(--ease)}
+.pain.done s{background-size:100% 3px;color:var(--dim)}
+.pd{margin-top:14px;font-size:15px;line-height:1.55;color:var(--dim);max-width:62ch}
+.fix{display:flex;gap:14px;align-items:baseline;margin-top:18px;font:500 clamp(1.125rem,1vw + .7rem,1.5rem)/1.35 var(--display);letter-spacing:-.01em;color:var(--mint)}
+.fix::before{content:"→";font-family:var(--mono);font-weight:400}
+.lowfx .fix{opacity:0;transform:translateX(-12px);transition:opacity .6s var(--ease) .35s,transform .8s var(--ease) .35s}
+.lowfx .pain.done .fix{opacity:1;transform:none}
+@media (max-width:860px){.pain{grid-template-columns:minmax(0,1fr);row-gap:14px}.pn{padding-top:0}}
+
+/* ── Как я захожу: шкала ── */
+.track{position:relative;margin-top:clamp(44px,5vw,80px)}
+.rail{position:absolute;left:10px;right:0;top:10px;height:2px;background:var(--edge);border-radius:2px}
+.rail i{display:block;height:100%;width:calc(var(--p,0) * 100%);border-radius:inherit;background:var(--grad);box-shadow:0 0 14px rgba(125,140,255,.55)}
+html:not(.lowfx) .rail i{width:100%}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px)}
+.tl li{position:relative;padding-top:52px}
+.dot{position:absolute;top:0;left:0;width:22px;height:22px;border-radius:50%;background:var(--onyx);border:2px solid var(--slate);transition:background-color .5s var(--ease),border-color .5s var(--ease),box-shadow .5s var(--ease)}
+.tl li.lit .dot,html:not(.lowfx) .dot{border-color:var(--violet);background:var(--violet);box-shadow:0 0 0 7px rgba(170,140,250,.14),0 0 22px rgba(170,140,250,.6)}
+.tl .k{font:300 clamp(2rem,2.6vw + .8rem,3.25rem)/1 var(--display);letter-spacing:-.035em;color:var(--ivory)}
+.tl h3{margin-top:18px;font-size:1.1875rem;line-height:1.3}
+.tl li > p:last-child{margin-top:10px;font-size:15px;line-height:1.55;color:var(--ash);max-width:34ch}
+@media (max-width:860px){
+  .rail{left:10px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .rail i{width:100%;height:calc(var(--p,0) * 100%)}
+  html:not(.lowfx) .rail i{height:100%}
+  .tl{grid-template-columns:minmax(0,1fr);gap:44px}
+  .tl li{padding:0 0 0 52px}
+}
+
+/* ── Условия: тарифы ── */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(40px,5vw,64px);align-items:stretch}
+.plan{display:flex;flex-direction:column;padding:clamp(24px,2.6vw,36px);border-radius:28px;background:var(--glass);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid var(--edge)}
+.plan h3{font:500 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--ash)}
+.plan .sum{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:36px}
+.plan .sum b{font:300 clamp(2.75rem,3.6vw + .8rem,4.5rem)/1 var(--display);letter-spacing:-.045em;color:var(--ivory);font-variant-numeric:tabular-nums;white-space:nowrap}
+.plan .sum small{font:400 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
+.plan > p{margin-top:28px;padding-top:22px;border-top:1px solid var(--edge);font-size:15px;line-height:1.55;color:var(--ash)}
+.plan.mid{background:linear-gradient(165deg,rgba(104,128,255,.26),rgba(170,140,250,.12) 55%,rgba(26,26,38,.6));border-color:rgba(125,140,255,.5);box-shadow:0 40px 90px -40px rgba(82,102,235,.7)}
+.plan.mid h3{color:var(--ivory)}
+.share{position:relative;margin-top:16px;padding:22px 28px 22px 64px;border-radius:22px;border:1px dashed rgba(248,186,76,.5);background:rgba(248,186,76,.06)}
+.share::before{content:"+%";position:absolute;left:24px;top:22px;font:500 15px/1.5 var(--mono);color:var(--amber)}
+.share p{margin:0;font-size:16px;line-height:1.5;color:var(--ivory)}
+#terms .note{margin-top:16px;font-size:14px;color:var(--dim);max-width:72ch}
+@media (max-width:860px){.plans{grid-template-columns:minmax(0,1fr)}.share{padding-left:56px}.share::before{left:20px}}
+
+/* ── Вопросы ── */
+.faq-h{position:sticky;top:120px}
+.faq details{border-top:1px solid var(--edge)}
+.faq details:last-child{border-bottom:1px solid var(--edge)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;align-items:center;padding:26px 0;font:500 clamp(1.125rem,.8vw + .8rem,1.4375rem)/1.3 var(--display);letter-spacing:-.012em;color:var(--ivory);transition:color .2s var(--ease)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .tog{flex:none;width:36px;height:36px}
+.faq summary .tog svg{width:12px;height:12px}
+.faq details[open] summary .tog{transform:rotate(45deg);background:var(--ivory);color:var(--onyx)}
+.faq details p{padding:0 64px 28px 0;max-width:62ch;font-size:16px;line-height:1.6;color:var(--ash)}
+@media (hover:hover){.faq summary:hover{color:#fff}}
+@media (max-width:860px){.faq-h{position:static}.faq details p{padding-right:0}}
+
+/* ── Контакт ── */
+.big.final{max-width:13ch}
+.avail{display:inline-flex;align-items:center;gap:12px;margin:28px 0 0;padding:11px 18px;border-radius:999px;border:1px solid rgba(74,212,158,.35);background:rgba(74,212,158,.08);font:400 12.5px/1.3 var(--mono);color:var(--ivory)}
+.avail i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--mint);animation:live 2.4s var(--ease) infinite}
+@keyframes live{0%{box-shadow:0 0 0 0 rgba(74,212,158,.55)}70%,100%{box-shadow:0 0 0 10px rgba(74,212,158,0)}}
+.contact{margin-top:clamp(36px,4vw,56px);padding:clamp(28px,4vw,56px);border-radius:32px;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);column-gap:var(--col);row-gap:40px;align-items:start;
+  background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid var(--edge)}
+.contact .lead{margin-top:0;font-size:1.125rem;color:var(--ivory)}
+@media (max-width:860px){.contact{grid-template-columns:minmax(0,1fr);border-radius:24px}}
+
+/* ── Подвал: огромное имя, тающее книзу ── */
+.foot{padding:28px 0 max(40px,env(safe-area-inset-bottom,0px));border-top:1px solid var(--edge);font-size:14px;color:var(--dim);overflow:hidden}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;margin-top:0;font-family:var(--mono);font-size:12.5px}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+.foot a{color:var(--dim)}
+.foot a:hover{color:var(--ivory)}
+@media (prefers-reduced-motion:reduce){.avail i{animation:none}}
+
+/* ══ Верх страницы в том же языке (30.11.2026: «надо верхний блок тоже перебрать… по всем пройтись,
+   и сверху цифрам, блокам»). ══ */
+.roles{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.roles .crole{margin:0;font-size:12px;padding:9px 14px}
+.hero .lead{font-size:clamp(1.0625rem,.5vw + .95rem,1.3125rem);line-height:1.55;max-width:40ch;margin-top:26px;color:var(--ash)}
+.hero-in > *:not(h1){animation:up .9s var(--ease) both}
+.hero-in > .roles{animation-delay:.18s}.hero-in > .lead{animation-delay:.26s}.hero-in > .actions{animation-delay:.34s}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.cue{font:400 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
+
+/* Подписи под сценой */
+.legend button{font:500 11px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.08em}
+#scene-cap{font:500 12px/44px var(--mono);text-transform:uppercase;letter-spacing:.08em}
+.legend button[aria-pressed="true"] i{background:var(--grad);box-shadow:0 0 10px rgba(125,140,255,.6)}
+
+/* Список систем рядом со сценой: номер моноширинным, слева полоса пройденного */
+.tx-list li{position:relative;padding-left:22px}
+.tx-list li::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:2px;border-radius:2px;background:var(--edge);transition:background .5s var(--ease),box-shadow .5s var(--ease)}
+.tx-list li.past::before{background:rgba(170,140,250,.45)}
+.tx-list li.on::before{background:linear-gradient(180deg,#7d8cff,#aa8cfa,#54bef4);box-shadow:0 0 12px rgba(125,140,255,.55)}
+.tx-list button{font-size:1.25rem;transition:color .3s var(--ease),font-size .45s var(--ease)}
+.tx-list li.on button{font-size:clamp(1.5rem,1.4vw + .8rem,2rem);letter-spacing:-.02em}
+.tx-i{font:500 12px/1 var(--mono);letter-spacing:.06em}
+.tx-list li.on .tx-i{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tx-b > div{padding-left:44px}
+.tx-b p{color:var(--ash)}
+.tx-b p.fact,.step .fact{display:flex;gap:12px;align-items:baseline;color:var(--mint);font-weight:500;border-top:0;padding-top:0}
+.tx-b p.fact::before,.step .fact::before{content:"→";font-family:var(--mono);font-weight:400}
+
+/* Телефон: счётчик «02 / 05» и заголовок блока */
+.step .tx-n{font:500 12px/1 var(--mono);letter-spacing:.08em}
+.step .tx-n b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (max-width:860px){
+  .hero .avail{font-size:11px;padding:9px 14px}
+  .step h2{font-size:1.875rem;letter-spacing:-.02em}
+}
+
+/* ══ Первый экран (30.11.2026). Имя — огромными буквами внизу, как подпись в подвале («нравится, как внизу
+   выглядит Sergio Zubov»). Фото: крупное тонированное на фоне не понравилось («синее стала… сместить налево»),
+   поэтому оно небольшое, слева у текста, без рамки — края мягко растворены, цвет обычный чёрно-белый. ══ */
+.hero{position:relative;grid-template-rows:minmax(0,1fr) auto auto;align-items:end}
+.hero-in{grid-row:1;align-self:center;max-width:min(580px,48%);padding-block:clamp(12px,3vh,40px) 0}
+.hero-top{display:flex;align-items:center;gap:8px 18px;margin-bottom:22px}
+.hero-ph{flex:none;position:relative;width:clamp(150px,14vw,210px);aspect-ratio:1;margin:-18px 0 -18px -26px;
+  -webkit-mask-image:radial-gradient(50% 50% at 46% 48%,#000 30%,rgba(0,0,0,.5) 62%,transparent 96%);mask-image:radial-gradient(50% 50% at 46% 48%,#000 30%,rgba(0,0,0,.5) 62%,transparent 96%);
+  animation:phin 1.4s var(--ease) both}
+.hero-ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%;
+  filter:grayscale(1) contrast(1.08) brightness(.84)}
+@keyframes phin{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+.hero .avail{margin:0}
+.roles{margin-top:0}
+.hero h1.hero-name{grid-row:2;margin:clamp(12px,3vh,32px) 0 0;font:600 clamp(3.25rem,12.2vw,11.75rem)/1.04 var(--display);letter-spacing:-.05em;white-space:nowrap}
+.hero-name .w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .16em .14em 0;margin:0 -.16em -.14em 0}
+.hero-name .w > span{display:inline-block;padding:0 .14em .14em 0;margin:0 -.14em -.14em 0;animation:rise 1.2s var(--ease) .15s both;
+  background:linear-gradient(180deg,#f3f3f8 25%,rgba(237,237,243,.58) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-name .w + .w > span{animation-delay:.25s;background:linear-gradient(180deg,#bcc2ff 20%,rgba(170,140,250,.62) 100%);-webkit-background-clip:text;background-clip:text}
+@keyframes rise{from{transform:translateY(108%)}to{transform:none}}
+.hero .cue{grid-row:3;margin-top:8px}
+@media (max-width:860px){
+  .hero{display:flex;flex-direction:column;align-items:stretch;padding-top:calc(var(--nav) + 12px)}
+  .hero-in{display:contents}
+  .hero-top{order:1;margin-bottom:6px}
+  .hero-ph{width:136px;margin:-12px 0 -12px -18px}
+  .hero h1.hero-name{order:2;margin:0 0 20px;font-size:clamp(2.75rem,14vw,5rem)}
+  .hero-in > .roles,.hero-in > .lead,.hero-in > .actions{order:3}
+  .hero .avail{font-size:11px;padding:9px 14px}
+}
+@media (prefers-reduced-motion:reduce){.hero-name .w > span,.hero-in > *,.hero-ph{animation:none}}
+
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="#top">Sergio Zubov</a><nav class="nav-links" aria-label="My projects"><a href="#take">What I take on</a><a href="#record">Projects</a><a href="#terms">Terms</a><a href="#faq">Questions</a></nav><div class="nav-tools"><div class="langs"><a href="../index.html" lang="ru" hreflang="ru">RU</a><a href="../es/index.html" lang="es" hreflang="es">ES</a><a href="../en/index.html" lang="en" hreflang="en" aria-current="page">EN</a></div><a class="btn pri sm" href="#contact">Write to me</a></div></div></header>
+<main>
+<section class="story" id="top"><div class="stage"><canvas id="scene" aria-hidden="true" data-labels="New lead|Contacted|Reminded|Replied|Deal;People on site|Report from the phone|Shared base and KPIs;Sources|Dashboard|Decision;Website|Bot|CRM|Work chat;Personal portal|On the phone|Start|Done"></canvas><div class="legend" role="group" aria-label="What the scene shows"><button type="button" aria-pressed="true" aria-label="Before the system"><i></i><span>Before the system</span></button><button type="button" aria-pressed="false" aria-label="Funnel"><i></i><span>Funnel</span></button><button type="button" aria-pressed="false" aria-label="Teams"><i></i><span>Teams</span></button><button type="button" aria-pressed="false" aria-label="Data"><i></i><span>Data</span></button><button type="button" aria-pressed="false" aria-label="Links"><i></i><span>Links</span></button><button type="button" aria-pressed="false" aria-label="Portal"><i></i><span>Portal</span></button><p id="scene-cap" aria-hidden="true">Before the system</p></div></div><div class="wrap hero" data-form="0"><div class="hero-in"><div class="hero-top"><div class="hero-ph"><img src="../sergio.jpg" alt="Sergio Zubov" width="640" height="640" fetchpriority="high"></div><p class="avail"><i></i>I take on one or two new teams per quarter.</p></div><p class="lead">I build my own companies and consult for others. Everywhere I implement the same things: process automation, team organisation, data, CRMs, bots, websites and apps.</p><div class="actions"><a class="btn pri" href="#contact">Bring me into a project</a><a class="btn ghost" href="#record">My projects</a></div></div><h1 class="hero-name"><span class="w"><span>Sergio</span></span> <span class="w"><span>Zubov</span></span></h1><p class="cue">Leads in private chats, numbers in someone's head. This is how it usually starts<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></p></div><div class="wrap chapters" id="take"><article class="step" id="st-1" data-form="1"><h2>CRM and sales automation</h2><p>I build a CRM for the business or set up an existing one: deal stages, scripts, rules and reminders. It fits any kind of sales: B2B and B2C, online and offline, with your own team or through partners.</p><p class="fact">Every client sits in one base, each with its next step in view.</p></article><article class="step" id="st-2" data-form="2"><h2>Organising teams</h2><p>I set up how people work in the office, remotely and on the road, including representatives who visit points of sale. Tasks, KPIs, motivation and reporting live in one system.</p><p class="fact">The manager sees everyone's work, and each person knows what earns them a bonus.</p></article><article class="step" id="st-3" data-form="3"><h2>Data and dashboards</h2><p>I collect data from any source: websites and marketplaces, the CRM, the books, spreadsheets, external databases. I bring it together and package it into dashboards built around the business's questions.</p><p class="fact">The number a decision rests on is right there, with no counting by hand.</p></article><article class="step" id="st-4" data-form="4"><h2>Bots and integrations</h2><p>I connect the company's systems to each other: the website, the CRM, the books, messengers and outside services. Bots take over the routine: they take in requests, send reminders, assign tasks and compile reports.</p><p class="fact">Nobody copies data by hand, and nothing gets lost between systems.</p></article><article class="step" id="st-5" data-form="5"><h2>Websites, portals and apps</h2><p>I build websites, portals and mobile apps for clients, partners, investors and staff. Each person sees their own: money, orders, tasks, stages.</p><p class="fact">Everything opens on a computer and on a phone.</p></article></div></section>
+<section class="sec" id="record"><div class="wrap"><h2 class="h2 big" data-rise><span class="w"><span style="--i:0">My</span></span> <span class="w hot"><span style="--i:1">projects</span></span></h2><p class="lead" data-rise>Companies I founded and companies I consult for. For them I build CRMs, bots, websites, apps and dashboards, and set up how teams work.</p><div class="cos"><article class="co" id="jet" data-rise><span class="co-n">01</span><div class="co-main"><h3>JET Powerbanks Argentina</h3><p class="co-line">International powerbank sharing, entering Argentina.</p><p class="croles"><span class="crole consultant">Consultant</span><span class="crole integrator">Integrator</span><span class="crole developer">Developer</span></p></div><div class="stats"><div class="stat"><b data-count="10" data-suf="">10</b><span>countries</span></div><div class="stat"><b data-count="70" data-suf="+">70+</b><span>cities</span></div><div class="stat"><b data-count="18000" data-suf="+">18,000+</b><span>stations</span></div></div><div class="co-foot"><p class="co-does"><span>The network's website in Argentina</span><span class="sep">·</span><span>CRM and sales automation</span><span class="sep">·</span><span>Organising the representatives' work: KPIs, motivation, reporting</span><span class="sep">·</span><span>Bots and reporting for the team</span></p><p class="co-links"><a href="https://jetshr.ar" target="_blank" rel="noopener">jetshr.ar<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p></div></article>
+<article class="co" id="alta" data-rise><span class="co-n">02</span><div class="co-main"><h3>ALTA Community</h3><p class="co-line">A community of entrepreneurs, experts and investors.</p><p class="croles"><span class="crole consultant">Consultant</span><span class="crole integrator">Integrator</span><span class="crole developer">Developer</span></p></div><div class="stats"><div class="stat"><b data-count="250" data-suf="+">250+</b><span>residents</span></div><div class="stat"><b data-count="20" data-suf="+">20+</b><span>countries</span></div><div class="stat"><b data-count="1000" data-suf="">1,000</b><span>LatAm Insights attendees</span></div></div><div class="co-foot"><p class="co-does"><span>The community CRM</span><span class="sep">·</span><span>The website and application intake</span><span class="sep">·</span><span>Bots and automation of the team's work</span><span class="sep">·</span><span>The founder's personal website</span></p><p class="co-links"><a href="https://altacommunity.net" target="_blank" rel="noopener">altacommunity.net<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a><a href="https://kruzement.com/" target="_blank" rel="noopener">kruzement.com<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p></div></article>
+<article class="co" id="vr" data-rise><span class="co-n">03</span><div class="co-main"><h3>VR Arena</h3><p class="co-line">A network of VR clubs in Buenos Aires: games, birthdays and corporate events.</p><p class="croles"><span class="crole consultant">Consultant</span><span class="crole integrator">Integrator</span></p></div><div class="stats"><div class="stat route"><b>VR clubs · Arena Pro · corporate · franchise</b></div></div><div class="co-foot"><p class="co-does"><span>Sales system: channels, CRM, funnels</span><span class="sep">·</span><span>An AI agent for WhatsApp and Instagram</span><span class="sep">·</span><span>Outreach to corporate clients</span><span class="sep">·</span><span>AI models on the club's computers</span></p></div></article>
+<article class="co" id="latigo" data-rise><span class="co-n">04</span><div class="co-main"><h3>Latigo</h3><p class="co-line">Imports from China, sold on Mercado Libre.</p><p class="croles"><span class="crole cofounder">Co-founder</span><span class="crole developer">Developer</span></p></div><div class="stats"><div class="stat route"><b>China → Argentina</b></div></div><div class="co-foot"><p class="co-does"><span>Demand analytics and product selection</span><span class="sep">·</span><span>Batch economics and supplier verification</span><span class="sep">·</span><span>Investor portals</span><span class="sep">·</span><span>Contract and settlement records</span></p></div></article>
+<article class="co" id="pilotaventa" data-rise><span class="co-n">05</span><div class="co-main"><h3>PilotaVenta</h3><p class="co-line">A Mercado Libre seller's workspace that replaces the platform's own panel.</p><p class="croles"><span class="crole founder">Founder</span><span class="crole developer">Developer</span></p></div><div class="stats"><div class="stat route"><b>orders · listings · chat · money · team</b></div><div class="stat"><b data-count="11" data-suf="">11</b><span>million catalogue listings scanned</span></div></div><div class="co-foot"><p class="co-does"><span>Product and development</span><span class="sep">·</span><span>Market data and the AI assistant</span><span class="sep">·</span><span>Sales and store onboarding</span></p><p class="co-links"><a href="https://pilotaventa.com" target="_blank" rel="noopener">pilotaventa.com<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p></div></article>
+<article class="co" id="picadarica" data-rise><span class="co-n">06</span><div class="co-main"><h3>PicadaRica</h3><p class="co-line">Premium beef jerky and its own sales network.</p><p class="croles"><span class="crole founder">Founder</span></p></div><div class="stats none"></div><div class="co-foot"><p class="co-does"><span>Production and sales</span><span class="sep">·</span><span>A bot that tracks batches, stock and orders</span><span class="sep">·</span><span>Website and sales channels</span></p><p class="co-links"><a href="https://neuroba.github.io/picadarica/" target="_blank" rel="noopener">neuroba.github.io/picadarica<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p></div></article></div></div></section>
+<section class="sec" id="when"><div class="wrap"><h2 class="h2 big" data-rise><span class="w"><span style="--i:0">When</span></span> <span class="w"><span style="--i:1">people</span></span> <span class="w hot"><span style="--i:2">call</span></span> <span class="w hot"><span style="--i:3">me</span></span> <span class="w hot"><span style="--i:4">in</span></span></h2><ol class="pains"><li class="pain" data-rise><span class="pn">01</span><div><h3><s>Sales run on private chats and memory</s></h3><p class="pd">Who wrote to whom and what was promised is known only to the person who wrote. They leave, and the funnel leaves with them.</p><p class="fix">One base: you can see who wrote to whom and what they promised.</p></div></li><li class="pain" data-rise><span class="pn">02</span><div><h3><s>Numbers get counted by hand once a month</s></h3><p class="pd">How much the company made on a product, a client or a batch after all costs, nobody can say on the spot.</p><p class="fix">The dashboard does the math, and the number is there right away.</p></div></li><li class="pain" data-rise><span class="pn">03</span><div><h3><s>The team speaks Russian, the market speaks Spanish</s></h3><p class="pd">Scripts, the website and messages to clients have to be in Argentine Spanish.</p><p class="fix">Scripts, the website and the bot speak Argentine Spanish.</p></div></li><li class="pain" data-rise><span class="pn">04</span><div><h3><s>A developer is needed and it's too early for a department</s></h3><p class="pd">A freelancer builds a piece and vanishes. A system needs someone who stays and answers for it.</p><p class="fix">One person builds the system and answers for it.</p></div></li></ol></div></section>
+<section class="sec" id="how"><div class="wrap"><h2 class="h2 big" data-rise><span class="w"><span style="--i:0">How</span></span> <span class="w"><span style="--i:1">I</span></span> <span class="w hot"><span style="--i:2">join</span></span> <span class="w"><span style="--i:3">a</span></span> <span class="w"><span style="--i:4">project</span></span></h2><div class="track"><div class="rail"><i></i></div><ol class="tl"><li data-rise><span class="dot"></span><p class="k">30 minutes</p><h3>A half-hour conversation</h3><p>You tell me what's slowing things down. I tell you straight whether I'll take it and where I'd start.</p></li><li data-rise><span class="dot"></span><p class="k">1 month</p><h3>The first month</h3><p>I go through the processes and set up what pays off soonest: a CRM, a bot, a dashboard, a website, an app or a new way for the team to work. By the end of the month it's already in use.</p></li><li data-rise><span class="dot"></span><p class="k">every week</p><h3>After that</h3><p>Improvements ship every week, with a short report. You can stop any month.</p></li></ol></div></div></section>
+<section class="sec" id="terms"><div class="wrap"><h2 class="h2 big" data-rise><span class="w hot"><span style="--i:0">Terms</span></span></h2><p class="lead" data-rise>I work month to month. The price depends on scope. Code, access and data stay with you.</p><div class="plans"><div class="plan" data-rise><h3>One area</h3><p class="sum"><b data-count="1500">$1,500</b><small>per month</small></p><p>One system: a CRM, a bot, a dashboard, a website or an app. Improvements every week and a weekly call.</p></div><div class="plan mid" data-rise><h3>Two or three areas</h3><p class="sum"><b data-count="2500">$2,500</b><small>per month</small></p><p>CRM, bots and dashboards wired together. Scripts, website and copy in Spanish. Two calls a week and a chat with the team.</p></div><div class="plan" data-rise><h3>The whole technical side</h3><p class="sum"><b data-count="4000">$4,000</b><small>per month</small></p><p>The technical side and all the data are on me. Portals for partners and investors. In touch with the team every day.</p></div></div><div class="share" data-rise><p>A partnership with a share is possible on top of the fixed fee, once the project's numbers are visible.</p></div><p class="note">There is no minimum term. Services and subscriptions (hosting, CRM, AI) are billed separately, at cost.</p></div></section>
+<section class="sec faq" id="faq"><div class="wrap split"><div class="faq-h"><h2 class="h2 big" data-rise><span class="w hot"><span style="--i:0">Questions</span></span></h2></div><div data-rise><details open><summary><span>How is this different from a freelancer or an agency?</span><span class="tog" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></span></summary><p>A freelancer does the task and leaves. An agency runs the project through a manager. I work inside the team: I sit in your chats and answer for everything working on Monday.</p></details><details><summary><span>Why month to month?</span><span class="tog" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></span></summary><p>The system a business runs on is never finished once and for all. Niches, people and platforms change, and the system changes with them.</p></details><details><summary><span>Who owns the code, access and data?</span><span class="tog" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></span></summary><p>You do. The repository, server, accounts and database live on your side. If we part ways, everything stays with you and keeps working.</p></details><details><summary><span>Do you take a share instead of money?</span><span class="tog" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></span></summary><p>Instead of money, no. On top of a fixed fee, yes, once the numbers are visible. One of my partnerships works exactly that way.</p></details><details><summary><span>I don't speak Spanish. Is that a problem?</span><span class="tog" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></span></summary><p>No. We talk in Russian, and the scripts, the website, the bot and the listings for local clients I write in Argentine Spanish.</p></details></div></div></section>
+<section class="sec" id="contact"><div class="wrap"><h2 class="h2 final big" data-rise><span class="w"><span style="--i:0">Tell</span></span> <span class="w"><span style="--i:1">me</span></span> <span class="w"><span style="--i:2">about</span></span> <span class="w"><span style="--i:3">the</span></span> <span class="w hot"><span style="--i:4">project</span></span></h2><p class="avail"><i></i>I take on one or two new teams per quarter.</p><div class="contact" data-rise><div><p class="lead">Half an hour of conversation, free. If it's my kind of job, I'll say where I'd start and which format fits. If it isn't, I'll say so right away.</p><div class="about"><p>I've lived in Buenos Aires for three years. My companies PilotaVenta and Latigo are here, along with the PicadaRica production.</p><p>In some companies I am a founder, in others I consult and implement, and I do the same thing in all of them: process automation, team organisation, data, CRMs, bots, websites and apps. I am also the one who answers for it all working.</p></div><div class="direct"><h3 class="label">Message me directly</h3><ul><li><a href="https://t.me/oxzuu" target="_blank" rel="noopener">Telegram @oxzuu</a></li><li><a href="https://www.linkedin.com/in/sergiozubov" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://t.me/zsv_life" target="_blank" rel="noopener">Channel @zsv_life</a></li></ul></div></div><div><form class="form" id="lead-form" action="https://formsubmit.co/zsv3003@gmail.com" method="POST"><input type="hidden" name="_subject" value="Новая заявка с сайта"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table"><input type="hidden" name="_next" value="https://neuroba.dev/?ok=1"><input type="text" name="_honey" hidden tabindex="-1" autocomplete="off"><div class="f"><label class="l" for="f-name">Your name</label><input type="text" id="f-name" name="name" required autocomplete="name"></div><div class="f"><label class="l" for="f-business">What the project is</label><textarea id="f-business" name="business" rows="2" required></textarea></div><div class="f"><label class="l" for="f-pain">What needs building or fixing</label><textarea id="f-pain" name="pain" rows="2" required></textarea></div><div class="f"><p class="l">Which scope is closer</p><div class="opts"><label><input type="radio" name="scope" value="unknown"><span>Not sure yet</span></label><label><input type="radio" name="scope" value="1500"><span>One area</span></label><label><input type="radio" name="scope" value="2500"><span>Two or three</span></label><label><input type="radio" name="scope" value="4000"><span>The whole technical side</span></label></div></div><div class="f"><label class="l" for="f-contact">Telegram, WhatsApp or email</label><input type="text" id="f-contact" name="contact" required></div><button type="submit" class="btn pri">Send</button></form><div class="ok" id="form-ok" hidden><h3>Got it. I'll reply within the day.</h3><p>I'll write on Telegram, WhatsApp or email and we'll set a time.</p></div></div></div></div></section>
+</main>
+<footer class="foot"><div class="wrap"><div>© 2026 Sergio Zubov · Palermo, Buenos Aires</div><nav><a href="https://t.me/oxzuu" target="_blank" rel="noopener">Telegram</a><a href="https://www.linkedin.com/in/sergiozubov" target="_blank" rel="noopener">LinkedIn</a></nav></div></footer>
+<script>
+/* Фон страницы: сияние (Сергей 30.11.2026). Путь к нему: «фон сплошной, некрасивый» → из примеров
+   с галерей выбран жидкий градиент (monopo.vn) → блестящие складки «похожи на шёлк, как будто буквы на шёлковом
+   белье лежат… надо современно, футуристично» → из точечной матрицы, контурных линий и сияния выбрано сияние.
+   Широкие мягкие поля цветов сцены (кобальт, фиалка, небо) с вертикальными «занавесями», без бликов; к краям
+   экрана темнее, при прокрутке поле смещается. WebGL, один шейдер на весь экран, считается в половинном размере;
+   30 кадров в секунду, на скрытой вкладке стоит, при «уменьшить движение» — один неподвижный кадр.
+   Без WebGL остаётся сплошной оникс. */
+(function () {
+  var cv = document.createElement('canvas');
+  var gl = cv.getContext('webgl', { antialias: false, alpha: false, preserveDrawingBuffer: false, powerPreference: 'low-power' });
+  if (!gl) return;
+  cv.id = 'bgfx';
+  cv.setAttribute('aria-hidden', 'true');
+  document.body.insertBefore(cv, document.body.firstChild);
+  document.documentElement.classList.add('bgfx');
+
+  var vs = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+  var fs = [
+    '#ifdef GL_FRAGMENT_PRECISION_HIGH',
+    'precision highp float;',
+    '#else',
+    'precision mediump float;',
+    '#endif',
+    'uniform vec2 res;uniform float t;uniform float sc;',
+    'vec2 h(vec2 p){p=vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3)));return -1.+2.*fract(sin(p)*43758.5453);}',
+    'float n(vec2 p){vec2 i=floor(p),f=fract(p),u=f*f*(3.-2.*f);',
+    ' return mix(mix(dot(h(i),f),dot(h(i+vec2(1.,0.)),f-vec2(1.,0.)),u.x),mix(dot(h(i+vec2(0.,1.)),f-vec2(0.,1.)),dot(h(i+vec2(1.,1.)),f-vec2(1.,1.)),u.x),u.y);}',
+    'float fb(vec2 p){float v=0.,a=.5;for(int i=0;i<4;i++){v+=a*n(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return v;}',
+    /* поле: пространство искривлено в два слоя, из этого и течение */
+    'float field(vec2 uv,out vec2 q,out vec2 r){float tt=t*.05;',
+    ' q=vec2(fb(uv+vec2(0.,tt)),fb(uv+vec2(5.2,1.3)-tt*.8));',
+    ' r=vec2(fb(uv+2.2*q+vec2(1.7,9.2)+tt*1.2),fb(uv+2.2*q+vec2(8.3,2.8)-tt));',
+    ' return fb(uv+2.4*r);}',
+    'vec3 tint(vec2 q,vec2 r){vec3 cob=vec3(.32,.40,.92),vio=vec3(.58,.45,.98),sky=vec3(.30,.72,.95);',
+    ' vec3 c=mix(cob,vio,smoothstep(-.25,.35,r.y));return mix(c,sky,smoothstep(.15,.55,q.x)*.55);}',
+    'void main(){',
+    ' vec2 fc=gl_FragCoord.xy;vec2 e=fc/res;vec3 onyx=vec3(.09,.09,.129);vec2 q,r;',
+    ' vec2 uv=fc/res.y;uv.y-=sc*.22;uv*=.62;float f=field(uv*vec2(1.,.55),q,r);',
+    /* мягкие поля и вертикальные «занавеси» сияния */
+    ' float k=smoothstep(-.3,.5,f+.25*q.y);float cur=.65+.35*sin(uv.x*14.+r.x*6.+t*.1);',
+    ' vec3 c=onyx+tint(q,r)*k*k*.6*cur;',
+    /* к краям экрана темнее: текст по краям не спорит с цветом */
+    ' float vg=smoothstep(1.25,.35,length((e-.5)*vec2(1.2,1.)));',
+    ' c=mix(onyx,c,.55+.45*vg);',
+    ' gl_FragColor=vec4(c,1.);',
+    '}'
+  ].join('\n');
+  function sh(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return gl.getShaderParameter(s, gl.COMPILE_STATUS) ? s : null; }
+  var v = sh(gl.VERTEX_SHADER, vs), f = sh(gl.FRAGMENT_SHADER, fs);
+  if (!v || !f) { cv.remove(); document.documentElement.classList.remove('bgfx'); return; }
+  var pr = gl.createProgram();
+  gl.attachShader(pr, v); gl.attachShader(pr, f); gl.linkProgram(pr);
+  if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) { cv.remove(); document.documentElement.classList.remove('bgfx'); return; }
+  gl.useProgram(pr);
+  var bufr = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, bufr);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  var loc = gl.getAttribLocation(pr, 'p');
+  gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+  var uRes = gl.getUniformLocation(pr, 'res'), uT = gl.getUniformLocation(pr, 't'), uSc = gl.getUniformLocation(pr, 'sc');
+
+
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var t0 = performance.now(), last = 0, raf = 0, on = false;
+  function size() {
+    var small = window.innerWidth < 861, k = small ? 0.4 : 0.5;
+    cv.width = Math.max(1, Math.round(window.innerWidth * k)); cv.height = Math.max(1, Math.round(window.innerHeight * k));
+    gl.viewport(0, 0, cv.width, cv.height);
+  }
+  function draw(now) {
+    gl.uniform2f(uRes, cv.width, cv.height);
+    gl.uniform1f(uT, still ? 40 : (now - t0) / 1000 + 40);
+    gl.uniform1f(uSc, still ? 0 : window.scrollY / Math.max(1, window.innerHeight));
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  }
+  function frame(now) {
+    raf = 0;
+    if (!on) return;
+    if (now - last > 31) { last = now; draw(now); }
+    raf = window.requestAnimationFrame(frame);
+  }
+  function start() { if (!on && !still && !document.hidden) { on = true; raf = window.requestAnimationFrame(frame); } }
+  function stop() { on = false; if (raf) { window.cancelAnimationFrame(raf); raf = 0; } }
+  size(); draw(performance.now()); start();
+  window.addEventListener('resize', function () { size(); draw(performance.now()); });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
+})();
+
+/* Шапка, вкладки с экранами, форма. Язык — отдельные страницы, словаря в браузере нет. */
+(function () {
+  function all(sel, el) { return Array.prototype.slice.call((el || document).querySelectorAll(sel)); }
+
+  /* Шапка: прозрачная над первым экраном, матовая после прокрутки. */
+  var nav = document.querySelector('.nav');
+  function stick() { if (nav) nav.classList.toggle('stuck', window.scrollY > 16); }
+  window.addEventListener('scroll', stick, { passive: true });
+  stick();
+
+  /* Вкладки с экранами: картинка и подпись лежат в самой кнопке. */
+  all('[data-gallery]').forEach(function (g) {
+    var img = g.querySelector('[data-shot]'), link = g.querySelector('[data-shot-link]'), cap = g.querySelector('[data-cap-out]');
+    all('.tabs button', g).forEach(function (b) {
+      b.addEventListener('click', function () {
+        all('.tabs button', g).forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+        var src = b.getAttribute('data-img');
+        if (img && src) {
+          img.setAttribute('src', src);
+          if (b.dataset.w) { img.setAttribute('width', b.dataset.w); img.setAttribute('height', b.dataset.h); }
+        }
+        if (link && src) link.setAttribute('href', src);
+        if (cap) cap.textContent = b.getAttribute('data-cap') || '';
+      });
+    });
+  });
+
+  /* Ссылка на строку послужного списка раскрывает её. */
+  function openTarget() {
+    var id = decodeURIComponent((location.hash || '').slice(1));
+    var el = id && document.getElementById(id);
+    if (el && el.tagName === 'DETAILS') el.open = true;
+  }
+  window.addEventListener('hashchange', openTarget);
+  openTarget();
+
+  /* Форма: сервис возвращает на тот же адрес с ?ok=1. */
+  var nx = document.querySelector('#lead-form input[name="_next"]');
+  if (nx && /^https?:$/.test(location.protocol)) nx.value = location.origin + location.pathname + '?ok=1';
+  var ok = false;
+  try { ok = new URLSearchParams(location.search).get('ok') === '1'; } catch (e) {}
+  if (ok) {
+    var f = document.getElementById('lead-form'), s = document.getElementById('form-ok');
+    if (f) f.hidden = true;
+    if (s) { s.hidden = false; s.scrollIntoView({ block: 'center' }); }
+  }
+})();
+
+/* Как сменяется текст рядом со сценой (выбор Сергея 30.11.2026 из трёх вариантов — «мне нравится вариант лист»).
+   На компьютере: слева все пять заголовков списком, текущий яркий и раскрыт с описанием, остальные свёрнуты;
+   сами блоки остаются пустой дорожкой для прокрутки (data-tx="list").
+   На телефоне для списка нет места — над текстом стоит сцена. Там текст стоит на месте и сменяется:
+   слова заголовка уходят вверх из-под маски, новые поднимаются, над ними счётчик «02 / 05» (data-tx="swap").
+   Без скрипта блоки просто идут друг за другом. Скрипт идёт до scene.js: сцена читает data-tx и в swap
+   выбирает блок по его верху. */
+(function () {
+  var story = document.querySelector('.story');
+  if (!story) return;
+  var small = window.matchMedia('(max-width: 860px)').matches;
+  var tx = small ? 'swap' : 'list';
+  document.documentElement.setAttribute('data-tx', tx);
+  var steps = Array.prototype.slice.call(story.querySelectorAll('.step'));
+  var stage = story.querySelector('.stage');
+
+  /* Слова в обёртках: внешняя обрезает (маска), внутренняя двигается. --i — номер слова для задержки. */
+  function split(el) {
+    var words = el.textContent.trim().split(/\s+/), out = [];
+    el.textContent = '';
+    words.forEach(function (w, i) {
+      var o = document.createElement('span'), s = document.createElement('span');
+      o.className = 'w'; s.textContent = w; s.style.setProperty('--i', i);
+      o.appendChild(s); el.appendChild(o);
+      if (i < words.length - 1) el.appendChild(document.createTextNode(' '));
+      out.push(o);
+    });
+    return out;
+  }
+
+  /* Какой блок сейчас ведёт: сцена ставит ему класс on. Прошедшим ставим past (слова уходят вверх),
+     в списке подсвечиваем тот же пункт. */
+  var items = [];
+  function sync() {
+    var cur = -1;
+    steps.forEach(function (el, n) { if (el.classList.contains('on')) cur = n; });
+    steps.forEach(function (el, n) { el.classList.toggle('past', cur > -1 && n < cur); });
+    items.forEach(function (li, n) { li.classList.toggle('on', n === cur); li.classList.toggle('past', cur > -1 && n < cur); });
+  }
+  if (window.MutationObserver) {
+    var mo = new MutationObserver(sync);
+    steps.forEach(function (el) { mo.observe(el, { attributes: true, attributeFilter: ['class'] }); });
+  }
+
+  if (tx === 'swap') {
+    steps.forEach(function (el, n) {
+      var num = document.createElement('p');
+      num.className = 'tx-n';
+      num.innerHTML = '<b>0' + (n + 1) + '</b> / 0' + steps.length;
+      el.insertBefore(num, el.firstChild);
+      split(el.querySelector('h2'));
+    });
+  }
+
+  if (tx === 'list') {
+    var wrap = document.createElement('div'), ol = document.createElement('ol');
+    wrap.className = 'wrap tx-wrap'; ol.className = 'tx-list';
+    steps.forEach(function (el, n) {
+      var li = document.createElement('li'), hd = document.createElement('h2'), btn = document.createElement('button'), body = document.createElement('div'), inner = document.createElement('div');
+      btn.type = 'button';
+      hd.appendChild(btn);
+      btn.innerHTML = '<span class="tx-i">0' + (n + 1) + '</span><span class="tx-h"></span>';
+      btn.querySelector('.tx-h').textContent = el.querySelector('h2').textContent;
+      btn.addEventListener('click', function () {
+        var b = stage.querySelectorAll('.legend button')[n + 1];
+        if (b) b.click();
+      });
+      body.className = 'tx-b';
+      Array.prototype.forEach.call(el.querySelectorAll('p'), function (p) { inner.appendChild(p.cloneNode(true)); });
+      body.appendChild(inner);
+      li.appendChild(hd); li.appendChild(body); ol.appendChild(li); items.push(li);
+    });
+    wrap.appendChild(ol);
+    story.appendChild(wrap);
+  }
+  sync();
+})();
+
+/* Сцена: цветные точки собираются в то, что видят люди, когда система работает. Canvas 2D, без библиотек.
+   Сцена закреплена на экране, листается текст рядом: какой блок дошёл до своей линии — та картина и собирается.
+   Картины: до системы (переписки, заметки и таблицы вперемешку) → CRM с этапами → улица с людьми, чьи
+   телефоны шлют отчёты в общую базу → позиции, график, решение → связки (сайт, бот, CRM, чат) → кабинет инвестора.
+   Правило: предмет нарисован таким, каким его видит человек, и на нём видно событие — нажатие, новая
+   карточка, отметка. Под предметами подписи, по связям бегут посылки.
+*/
+(function () {
+  var cv = document.getElementById('scene');
+  if (!cv || !cv.getContext) return;
+  var ctx = cv.getContext('2d');
+  var stage = cv.parentElement, story = stage.parentElement;
+  var capEl = document.getElementById('scene-cap');
+  var ticks = Array.prototype.slice.call(stage.querySelectorAll('.legend button'));
+  /* Блоки текста по порядку картин: первый экран, затем пять блоков «что я строю». */
+  var blocks = Array.prototype.slice.call(story.querySelectorAll('[data-form]'));
+  var navEl = document.querySelector('.nav');
+  var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+  var small = window.matchMedia && window.matchMedia('(max-width: 860px)').matches;
+  var N = small ? 2800 : 6000;
+  var TAU = Math.PI * 2;
+
+  /* Цвета точек. У каждого своя роль во всех картинах:
+     0 каркас · 1 второстепенный каркас · 2 кобальт (основные данные) · 3 небо (вода, сообщения)
+     4 мята (готово, рост) · 5 янтарь (деньги, внимание) · 6 коралл (метки, срочное) · 7 фиалка (вход). */
+  var IVORY = 0, MIST = 1, COBALT = 2, SKY = 3, MINT = 4, AMBER = 5, CORAL = 6, VIOLET = 7;
+  var PAL = ['rgb(237,237,243)', 'rgb(128,134,166)', 'rgb(104,128,255)', 'rgb(84,190,244)', 'rgb(74,212,158)', 'rgb(248,186,76)', 'rgb(250,112,96)', 'rgb(170,140,250)'];
+
+  /* Детерминированный генератор: картины одинаковые при каждом открытии. */
+  var seed = 20261129;
+  function r() { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }
+
+  function buf() { var a = new Float32Array(N * 3); a.col = new Uint8Array(N); return a; }
+  function put(a, i, x, y, z, c) { a[i * 3] = x; a[i * 3 + 1] = y; a[i * 3 + 2] = z; a.col[i] = c || 0; }
+
+  /* ── Чем рисуем ── */
+  /* Чертёж из частей: линии, дуги, заливки, круги. Точки делятся между частями по весу.
+     tf — куда положить точку чертежа в пространстве картины (наклонить предмет, поставить его стоймя). */
+  function sketch(tf) {
+    var parts = [], J = 0.008;
+    function part(w, c, at) { parts.push([w, c, at]); }
+    var s = {
+      /* отрезок; z1 — глубина второго конца, если концы на разной глубине */
+      line: function (x0, y0, x1, y1, z, w, c, z1) {
+        if (z1 === undefined) z1 = z;
+        part(w, c, function () { var t = r(); return [x0 + (x1 - x0) * t + (r() - 0.5) * J, y0 + (y1 - y0) * t + (r() - 0.5) * J, z + (z1 - z) * t]; });
+      },
+      /* пунктир из n штрихов */
+      dash: function (x0, y0, x1, y1, z, w, c, z1, n) {
+        part(w, c, function () { var t = (Math.floor(r() * n) + r() * 0.5) / n; return [x0 + (x1 - x0) * t, y0 + (y1 - y0) * t, z + (z1 - z) * t]; });
+      },
+      arc: function (x, y, rad, a0, a1, z, w, c) {
+        part(w, c, function () { var t = a0 + (a1 - a0) * r(), d = rad + (r() - 0.5) * J; return [x + Math.cos(t) * d, y + Math.sin(t) * d, z]; });
+      },
+      /* рамка: вес на всю рамку, делится по длине; rad — скругление углов */
+      round: function (x0, y0, x1, y1, rad, z, w, c) {
+        var a = x1 - x0 - 2 * rad, b = y1 - y0 - 2 * rad, q = Math.PI / 2 * rad, k = w / (2 * a + 2 * b + 4 * q), h = Math.PI / 2;
+        s.line(x0 + rad, y0, x1 - rad, y0, z, a * k, c); s.line(x0 + rad, y1, x1 - rad, y1, z, a * k, c);
+        s.line(x0, y0 + rad, x0, y1 - rad, z, b * k, c); s.line(x1, y0 + rad, x1, y1 - rad, z, b * k, c);
+        if (!rad) return;
+        s.arc(x1 - rad, y1 - rad, rad, 0, h, z, q * k, c); s.arc(x0 + rad, y1 - rad, rad, h, 2 * h, z, q * k, c);
+        s.arc(x0 + rad, y0 + rad, rad, 2 * h, 3 * h, z, q * k, c); s.arc(x1 - rad, y0 + rad, rad, 3 * h, 4 * h, z, q * k, c);
+      },
+      fill: function (x0, y0, x1, y1, z, w, c) { part(w, c, function () { return [x0 + (x1 - x0) * r(), y0 + (y1 - y0) * r(), z]; }); },
+      disc: function (x, y, rad, z, w, c) { part(w, c, function () { var t = r() * TAU, d = Math.sqrt(r()) * rad; return [x + Math.cos(t) * d, y + Math.sin(t) * d, z]; }); },
+      /* разложить n точек, начиная с номера i0 */
+      render: function (a, i0, n) {
+        var total = 0, acc = 0, i = i0, k, p, end, v;
+        for (k = 0; k < parts.length; k++) total += parts[k][0];
+        for (k = 0; k < parts.length; k++) {
+          p = parts[k]; acc += p[0]; end = k === parts.length - 1 ? i0 + n : i0 + Math.round(n * acc / total);
+          for (; i < end; i++) { v = p[2](); if (tf) v = tf(v); put(a, i, v[0], v[1], v[2], p[1]); }
+        }
+      }
+    };
+    return s;
+  }
+  /* Наклонить, повернуть, растянуть и перенести предмет. */
+  function turn(px, py, pz, rx, ry, rz, sc) {
+    var c1 = Math.cos(rx), s1 = Math.sin(rx), c2 = Math.cos(ry), s2 = Math.sin(ry), c3 = Math.cos(rz), s3 = Math.sin(rz);
+    return function (v) {
+      var x = v[0] * sc, y = v[1] * sc, z = v[2] * sc;
+      var x1 = x * c3 - y * s3, y1 = x * s3 + y * c3;
+      var y2 = y1 * c1 - z * s1, z2 = y1 * s1 + z * c1;
+      return [px + x1 * c2 + z2 * s2, py + y2, pz - x1 * s2 + z2 * c2];
+    };
+  }
+  /* нажатие: кольцо с точкой в середине */
+  function tap(s, x, y, z) { s.arc(x, y, 0.055, 0, TAU, z, 0.4, IVORY); s.disc(x, y, 0.02, z, 0.16, IVORY); }
+  /* галочка размера k */
+  function check(s, x, y, k, z, w, c) { s.line(x - 0.5 * k, y + 0.02 * k, x - 0.12 * k, y - 0.36 * k, z, w * 0.4, c); s.line(x - 0.12 * k, y - 0.36 * k, x + 0.55 * k, y + 0.42 * k, z, w * 0.6, c); }
+  /* часы */
+  function clock(s, x, y, rad, z, w, c) { s.arc(x, y, rad, 0, TAU, z, w * 0.7, c); s.line(x, y, x, y + rad * 0.62, z, w * 0.15, c); s.line(x, y, x + rad * 0.5, y, z, w * 0.15, c); }
+  /* связка: пунктир со стрелкой на конце; e = [x0, y0, z0, x1, y1, z1] */
+  function arrow(s, e, w) {
+    var dx = e[3] - e[0], dy = e[4] - e[1], ln = Math.sqrt(dx * dx + dy * dy), ux = dx / ln, uy = dy / ln, ah = 0.055;
+    s.dash(e[0], e[1], e[3], e[4], e[2], w, MIST, e[5], Math.max(2, Math.round(ln / 0.06)));
+    s.line(e[3], e[4], e[3] - (ux * 0.87 - uy * 0.5) * ah, e[4] - (uy * 0.87 + ux * 0.5) * ah, e[5], 0.16, IVORY);
+    s.line(e[3], e[4], e[3] - (ux * 0.87 + uy * 0.5) * ah, e[4] - (uy * 0.87 - ux * 0.5) * ah, e[5], 0.16, IVORY);
+  }
+  /* Посылки на путях: ways = [[x0, y0, z0, x1, y1, z1, цвет], …], per — сколько посылок на каждом пути,
+     share — доля всех точек. Занимают конец буфера; возвращает номер их первой точки.
+     Места на пути у всех одинаковые: посылка доходит до конца одного пути в тот миг, когда следующая выходит на другой. */
+  function packets(a, ways, per, share, shape) {
+    var packs = ways.length * per, each = Math.max(6, Math.floor(N * share / packs)), n = each * packs, i0 = N - n, c = 0;
+    var fl = { i0: i0, n: n, vec: new Float32Array(n * 3), ph: new Float32Array(n) };
+    for (var k = 0; k < ways.length; k++) {
+      var w = ways[k];
+      for (var m = 0; m < per; m++) {
+        var t = (m + 0.5) / per;
+        for (var j = 0; j < each; j++, c++) {
+          var u = r() * 2 - 1, th = r() * TAU, q = Math.sqrt(1 - u * u), d = Math.pow(r(), 0.5) * 0.028;
+          var o = shape ? shape(w) : [q * Math.cos(th) * d, q * Math.sin(th) * d, u * d * 0.4, w[6]];
+          put(a, i0 + c, w[0] + (w[3] - w[0]) * t + o[0], w[1] + (w[4] - w[1]) * t + o[1], w[2] + (w[5] - w[2]) * t + 0.01 + o[2], o[3]);
+          fl.vec[c * 3] = w[3] - w[0]; fl.vec[c * 3 + 1] = w[4] - w[1]; fl.vec[c * 3 + 2] = w[5] - w[2]; fl.ph[c] = t;
+        }
+      }
+    }
+    a.flow = fl;
+    return i0;
+  }
+
+  /* ── Картины ── */
+  /* «До системы», как это выглядит у людей: лиды в личных переписках, заметки на стикерах, обрывки таблиц.
+     Всё уже есть, но лежит как попало: каждый предмет под своим углом и на своей глубине. */
+  function mess() {
+    var a = buf(), i = 0, loose = Math.floor(N * 0.07), total = 0, k, m;
+    /* предмет: [вид, x, y, z, наклон вперёд, поворот вбок, поворот в плоскости, размер, цвет, вес] */
+    var items = [
+      ['bubble', -0.62, 0.64, 0.25, 0.3, -0.45, 0.16, 1.25, MINT, 1.6],
+      ['bubble', 0.56, 0.82, -0.3, -0.25, 0.5, -0.12, 1.05, SKY, 1.25],
+      ['bubble', 0.94, 0.12, 0.35, 0.35, 0.3, 0.22, 0.95, VIOLET, 1.1],
+      ['bubble', -1.04, -0.02, -0.2, -0.3, -0.5, -0.2, 0.8, CORAL, 0.9],
+      ['bubble', 0.24, -0.9, 0.3, 0.45, 0.2, -0.28, 0.85, MINT, 0.95],
+      ['bubble', -0.3, 0.1, 0.6, -0.1, 0.3, 0.1, 0.75, SKY, 0.8],
+      ['table', 0.14, 0.32, -0.3, 0.45, -0.3, -0.14, 1.3, MIST, 2.3],
+      ['table', -0.74, -0.74, 0.1, -0.4, 0.4, 0.28, 0.85, MIST, 1.2],
+      ['note', 0.8, -0.58, -0.1, 0.3, -0.5, 0.32, 1.1, AMBER, 1.05],
+      ['note', -0.12, -0.44, -0.35, -0.5, 0.2, -0.22, 0.9, AMBER, 0.85],
+      ['note', -1.06, 0.54, -0.4, 0.2, 0.55, 0.3, 0.75, AMBER, 0.65],
+      ['card', 0.38, -0.18, 0.18, 0.2, 0.55, -0.1, 1, COBALT, 1.05]
+    ];
+    for (k = 0; k < items.length; k++) total += items[k][9];
+    for (k = 0; k < items.length; k++) {
+      var it = items[k], n = k === items.length - 1 ? N - loose - i : Math.round((N - loose) * it[9] / total), c = it[8];
+      var s = sketch(turn(it[1], it[2], it[3], it[4], it[5], it[6], it[7]));
+      if (it[0] === 'bubble') {             /* сообщение из личной переписки */
+        s.round(-0.3, -0.15, 0.3, 0.15, 0.08, 0, 1.3, c); s.fill(-0.26, -0.11, 0.26, 0.11, 0, 1, c);
+        s.line(-0.2, 0.045, 0.18, 0.045, 0.004, 0.32, IVORY); s.line(-0.2, -0.05, 0.04, -0.05, 0.004, 0.22, IVORY);
+        s.line(-0.2, -0.15, -0.27, -0.25, 0, 0.14, c); s.line(-0.27, -0.25, -0.08, -0.15, 0, 0.18, c);
+      } else if (it[0] === 'table') {       /* обрывок таблицы */
+        s.round(-0.32, -0.22, 0.32, 0.22, 0, 0, 1.6, IVORY);
+        for (m = 1; m < 4; m++) s.line(-0.32 + m * 0.16, -0.22, -0.32 + m * 0.16, 0.22, 0, 0.3, MIST);
+        for (m = 1; m < 4; m++) s.line(-0.32, -0.22 + m * 0.11, 0.32, -0.22 + m * 0.11, 0, 0.42, MIST);
+        s.fill(-0.32, 0.11, 0.32, 0.22, 0, 0.9, IVORY);
+        s.fill(-0.16, -0.11, 0, 0, 0, 0.35, AMBER); s.fill(0.16, 0, 0.32, 0.11, 0, 0.35, COBALT);
+      } else if (it[0] === 'note') {        /* заметка на стикере */
+        s.round(-0.16, -0.16, 0.16, 0.16, 0, 0, 0.9, c); s.fill(-0.14, -0.14, 0.14, 0.14, 0, 1.1, c);
+        for (m = 0; m < 3; m++) s.line(-0.1, 0.07 - m * 0.07, m === 2 ? 0.02 : 0.1, 0.07 - m * 0.07, 0.004, 0.2, IVORY);
+      } else {                              /* контакт без истории */
+        s.round(-0.27, -0.16, 0.27, 0.16, 0.03, 0, 1.4, c);
+        s.disc(-0.16, 0.02, 0.065, 0, 0.6, IVORY);
+        s.line(-0.04, 0.06, 0.2, 0.06, 0, 0.35, IVORY); s.line(-0.04, -0.03, 0.12, -0.03, 0, 0.25, MIST); s.line(-0.2, -0.1, 0.2, -0.1, 0, 0.3, MIST);
+      }
+      s.render(a, i, n); i += n;
+    }
+    for (; i < N; i++) {
+      var u2 = r() * 2 - 1, t2 = r() * TAU, s2 = Math.sqrt(1 - u2 * u2), d = 0.3 + Math.pow(r(), 0.7) * 1.15;
+      put(a, i, s2 * Math.cos(t2) * d, u2 * d, s2 * Math.sin(t2) * d, MIST);
+    }
+    return a;
+  }
+
+  /* CRM глазами менеджера: окно приложения (шапка с поиском и кнопкой «новый лид»), пять колонок этапов,
+     в каждой карточки клиентов: аватар, имя, строка. Чем дальше этап, тем карточек меньше. Над колонками
+     по дорожке едут карточки лидов из этапа в этап. Подписи этапов — под последней карточкой колонки. */
+  function pipeline() {
+    var oy = -0.1, a = buf(), s = sketch(function (v) { return [v[0], v[1] + oy, v[2]]; }), k, m;
+    var cols = [VIOLET, COBALT, SKY, MINT, AMBER], count = [5, 4, 3, 2, 1];
+    var cw = 0.5, pitch = 0.56, x0 = -1.37, ch = 0.14, step = 0.175, top = 0.4, lane = 0.56, tags = [], ways = [];
+    /* окно CRM */
+    s.round(-1.47, -0.68, 1.47, 0.98, 0.04, 0, 6, IVORY);
+    s.line(-1.47, 0.84, 1.47, 0.84, 0, 1.2, IVORY);
+    s.disc(-1.38, 0.91, 0.022, 0, 0.1, CORAL); s.disc(-1.3, 0.91, 0.022, 0, 0.1, AMBER); s.disc(-1.22, 0.91, 0.022, 0, 0.1, MINT);
+    s.round(-0.5, 0.875, 0.5, 0.945, 0.03, 0, 0.7, MIST);
+    s.fill(1.08, 0.875, 1.38, 0.945, 0, 0.6, COBALT);
+    function card(x, y, c, last) {
+      s.round(x, y, x + cw, y + ch, 0.03, 0, 1, c);
+      s.fill(x + 0.02, y + 0.02, x + cw - 0.02, y + ch - 0.02, 0, last ? 0.7 : 0.3, c);
+      s.disc(x + 0.075, y + ch / 2, 0.036, 0.004, 0.3, IVORY);
+      s.line(x + 0.14, y + ch * 0.64, x + 0.38, y + ch * 0.64, 0.004, 0.22, IVORY);
+      s.line(x + 0.14, y + ch * 0.34, x + 0.3, y + ch * 0.34, 0.004, 0.12, MIST);
+      if (last) check(s, x + cw - 0.07, y + ch / 2, 0.06, 0.006, 0.3, IVORY);
+    }
+    for (k = 0; k < 5; k++) {
+      var cx0 = x0 + k * pitch;
+      s.fill(cx0, 0.72, cx0 + cw, 0.75, 0, 0.6, cols[k]);                 /* шапка колонки */
+      s.line(cx0, lane - 0.09, cx0 + cw, lane - 0.09, 0, 0.12, MIST);     /* дорожка над карточками */
+      for (m = 0; m < count[k]; m++) card(cx0, top - m * step - ch, cols[k], k === 4);
+      tags.push([cx0 + 0.02, top - (count[k] - 1) * step - ch - 0.04 + oy, 0, k, -1]);
+      if (k < 4) ways.push([cx0 + cw / 2, lane + oy, 0.03, cx0 + pitch + cw / 2, lane + oy, 0.03, cols[k + 1]]);
+    }
+    /* едущая карточка лида: рамка и аватар; цвет — этапа, в который она едет */
+    var end = packets(a, ways, 1, 0.07, function (w) {
+      var q = r(), dx, dy;
+      if (q < 0.62) { var p = r() * 1.04; if (p < 0.8) { dx = p % 0.4 - 0.2; dy = p < 0.4 ? 0.06 : -0.06; } else { dx = p < 0.92 ? -0.2 : 0.2; dy = (r() - 0.5) * 0.12; } }
+      else if (q < 0.8) { var t2 = r() * TAU, d2 = Math.sqrt(r()) * 0.03; dx = -0.13 + Math.cos(t2) * d2; dy = Math.sin(t2) * d2; return [dx, dy, 0, IVORY]; }
+      else { dx = -0.07 + r() * 0.2; dy = 0.012; return [dx, dy, 0, IVORY]; }
+      return [dx, dy, 0, w[6]];
+    });
+    s.render(a, 0, end);
+    a.tags = tags;
+    return a;
+  }
+
+  /* Работа команды на местах, как её видит руководитель: улица с тремя точками (у каждой навес, дверь,
+     витрина и значок статуса: две отработаны, одна в работе), перед точками люди с телефонами.
+     Из каждого телефона отчёт уходит в общую базу: там строка на человека, его KPI и статус. */
+  function field() {
+    var a = buf(), s = sketch(), k, m, c, y;
+    var xs = [-1.0, 0, 1.0], cols = [MINT, SKY, VIOLET], awn = [CORAL, AMBER, COBALT], zp = 0.25;
+    var bx0 = -0.8, bx1 = 0.8, by0 = 0.32, by1 = 0.98, rows = [0.76, 0.62, 0.48], kpi = [0.86, 0.64, 0.38], ends = [-0.45, 0, 0.45];
+    var ways = [];
+    /* общая база: окно, шапка, строка на каждого — аватар цвета человека, имя, полоса KPI, статус */
+    s.round(bx0, by0, bx1, by1, 0.04, 0, 5, IVORY);
+    s.line(bx0, 0.88, bx1, 0.88, 0, 0.9, IVORY);
+    s.disc(-0.72, 0.93, 0.022, 0, 0.1, CORAL); s.disc(-0.65, 0.93, 0.022, 0, 0.1, AMBER); s.disc(-0.58, 0.93, 0.022, 0, 0.1, MINT);
+    for (k = 0; k < 3; k++) {
+      y = rows[k];
+      s.disc(-0.7, y, 0.042, 0, 0.5, cols[k]);
+      s.line(-0.62, y + 0.016, -0.4, y + 0.016, 0, 0.3, IVORY); s.line(-0.62, y - 0.026, -0.48, y - 0.026, 0, 0.15, MIST);
+      s.line(-0.3, y, 0.5, y, 0, 0.3, MIST);
+      s.fill(-0.3, y - 0.018, -0.3 + 0.8 * kpi[k], y + 0.018, 0.004, 0.3 + kpi[k], k < 2 ? MINT : AMBER);
+      if (k < 2) check(s, 0.64, y, 0.07, 0.004, 0.4, MINT); else clock(s, 0.64, y, 0.04, 0.004, 0.45, AMBER);
+    }
+    /* улица: тротуар, проезжая часть с разметкой */
+    s.line(-1.45, -0.5, 1.45, -0.5, 0, 1.2, IVORY);
+    s.line(-1.45, -0.74, 1.45, -0.74, 0.06, 1.1, MIST);
+    s.line(-1.45, -0.98, 1.45, -0.98, 0.06, 1.1, MIST);
+    s.dash(-1.4, -0.86, 1.4, -0.86, 0.06, 0.7, AMBER, 0.06, 14);
+    for (k = 0; k < 3; k++) {
+      c = xs[k];
+      /* точка: фасад, навес с фестонами, дверь, витрина, значок статуса */
+      s.round(c - 0.31, -0.5, c + 0.31, -0.1, 0, 0, 1.8, MIST);
+      s.fill(c - 0.33, -0.1, c + 0.33, 0.02, 0, 1.5, awn[k]);
+      for (m = 0; m < 5; m++) s.arc(c - 0.264 + m * 0.132, -0.1, 0.066, Math.PI, TAU, 0, 0.16, awn[k]);
+      s.round(c - 0.12, -0.5, c, -0.22, 0, 0, 0.5, MIST);
+      s.fill(c + 0.06, -0.38, c + 0.26, -0.18, 0, 0.55, SKY);
+      if (k < 2) { s.disc(c + 0.2, 0.13, 0.05, 0.01, 0.45, MINT); check(s, c + 0.2, 0.13, 0.05, 0.014, 0.2, IVORY); }
+      else { s.disc(c + 0.2, 0.13, 0.05, 0.01, 0.45, AMBER); clock(s, c + 0.2, 0.13, 0.03, 0.014, 0.25, IVORY); }
+      /* человек перед точкой: голова, корпус его цвета, рука, телефон */
+      var px = c - 0.24;
+      s.disc(px, -0.2, 0.066, zp, 0.6, IVORY);
+      s.round(px - 0.09, -0.68, px + 0.09, -0.3, 0.06, zp, 0.85, cols[k]);
+      s.fill(px - 0.075, -0.665, px + 0.075, -0.315, zp, 1.3, cols[k]);
+      s.line(px + 0.07, -0.42, px + 0.12, -0.48, zp + 0.01, 0.14, cols[k]);
+      s.round(px + 0.1, -0.55, px + 0.19, -0.39, 0.015, zp + 0.02, 0.45, IVORY);
+      s.fill(px + 0.112, -0.538, px + 0.178, -0.402, zp + 0.02, 0.3, cols[k]);
+      ways.push([px + 0.145, -0.39, zp + 0.02, ends[k], by0, 0, cols[k]]);
+    }
+    for (k = 0; k < 3; k++) arrow(s, ways[k], 0.8);
+    s.render(a, 0, packets(a, ways, 2, 0.035));
+    /* подписи: люди — под улицей слева, отчёт — у стрелки первого человека, база — над окном */
+    a.tags = [[-1.45, -1.04, 0, 0, -1], [-1.5, 0.3, 0, 1, -1], [0, 1.13, 0, 2]];
+    return a;
+  }
+
+  /* Данные глазами того, кто решает о закупке: слева позиции маркетплейса (картинка, название, цена),
+     в середине график спроса с линией цены, справа карточка решения с галочкой и нажатой кнопкой. */
+  function data() {
+    var a = buf(), s = sketch(), i = 0, n, m, thumbs = [VIOLET, SKY, CORAL];
+    var ways = [[-0.9, 0.1, 0, -0.54, 0, 0.03, AMBER], [0.54, 0, 0.03, 0.9, 0.1, 0.06, MINT]], end = packets(a, ways, 2, 0.03);
+    /* график: столбцы по неделям, последний — зелёный, янтарная линия над ними */
+    var Hh = [0.3, 0.45, 0.4, 0.62, 0.55, 0.85], nb = Hh.length, w = 0.115, gap = 0.165, bx = -(nb - 1) * gap / 2, base = -0.5, hs = 1.25;
+    var sum = Hh.reduce(function (t, v) { return t + v; }, 0), nChart = Math.floor(N * 0.36);
+    var nFloor = Math.floor(nChart * 0.06), nGrid = Math.floor(nChart * 0.08), nLine = Math.floor(nChart * 0.16);
+    for (n = 0; n < nFloor; n++, i++) put(a, i, (r() * 2 - 1) * 0.58, base, (r() - 0.5) * 0.16, MIST);
+    for (n = 0; n < nGrid; n++, i++) put(a, i, (r() * 2 - 1) * 0.58, base + hs * 0.9 * (1 + Math.floor(r() * 3)) / 3, -0.12, MIST);
+    for (n = 0; n < nLine; n++, i++) {
+      if (r() < 0.36) {
+        var vb = Math.floor(r() * nb), va = r() * TAU, vd = Math.sqrt(r()) * 0.03;
+        put(a, i, bx + vb * gap + Math.cos(va) * vd, base + hs * Hh[vb] + 0.12 + Math.sin(va) * vd, 0.1, AMBER);
+      } else {
+        var u = r() * (nb - 1), b0 = Math.floor(u), f = u - b0;
+        put(a, i, bx + u * gap, base + hs * (Hh[b0] + (Hh[Math.min(nb - 1, b0 + 1)] - Hh[b0]) * f) + 0.12 + (r() - 0.5) * 0.008, 0.1, AMBER);
+      }
+    }
+    while (i < nChart) {
+      var pick = r() * sum, b = 0;
+      while (b < nb - 1 && pick > Hh[b]) { pick -= Hh[b]; b++; }
+      var hh = hs * Hh[b], cx0 = bx + b * gap, face = r(), px, pz, py = base + r() * hh, col = b === nb - 1 ? MINT : COBALT;
+      if (face < 0.5) { px = cx0 + (r() - 0.5) * w; pz = w / 2; }
+      else if (face < 0.58) { px = cx0 + (r() - 0.5) * w; pz = -w / 2; }
+      else if (face < 0.72) { px = cx0 - w / 2; pz = (r() - 0.5) * w; }
+      else if (face < 0.86) { px = cx0 + w / 2; pz = (r() - 0.5) * w; }
+      else { px = cx0 + (r() - 0.5) * w; pz = (r() - 0.5) * w; py = base + hh; col = b === nb - 1 ? IVORY : SKY; }
+      put(a, i, px, py, pz, col); i++;
+    }
+    /* позиции маркетплейса: три карточки товара, ниже их ещё много */
+    for (m = 0; m < 3; m++) {
+      var y0 = 0.33 - m * 0.4;
+      s.round(-1.4, y0, -0.9, y0 + 0.33, 0.03, 0, 1.7, MIST);
+      s.fill(-1.36, y0 + 0.08, -1.2, y0 + 0.25, 0, 1.1, thumbs[m]);
+      s.line(-1.15, y0 + 0.24, -0.95, y0 + 0.24, 0, 0.3, IVORY); s.line(-1.15, y0 + 0.17, -1.02, y0 + 0.17, 0, 0.2, MIST);
+      s.fill(-1.15, y0 + 0.06, -1, y0 + 0.11, 0, 0.5, AMBER);
+    }
+    for (m = 0; m < 3; m++) s.disc(-1.15, -0.55 - m * 0.065, 0.016, 0, 0.1, MIST);
+    /* решение: товар, галочка, сумма, кнопка «в закупку» */
+    s.round(0.9, -0.5, 1.4, 0.66, 0.04, 0.06, 4.4, IVORY);
+    s.fill(0.95, 0.44, 1.09, 0.59, 0.06, 0.8, VIOLET);
+    s.line(1.13, 0.56, 1.34, 0.56, 0.06, 0.3, IVORY); s.line(1.13, 0.48, 1.28, 0.48, 0.06, 0.2, MIST);
+    s.arc(1.15, 0.17, 0.14, 0, TAU, 0.06, 1.3, MINT); check(s, 1.15, 0.17, 0.13, 0.064, 1, MINT);
+    s.fill(0.97, -0.15, 1.2, -0.09, 0.06, 0.7, AMBER); s.line(1.24, -0.12, 1.33, -0.12, 0.06, 0.14, MIST);
+    s.round(0.96, -0.42, 1.34, -0.29, 0.03, 0.06, 0.9, MINT); s.fill(0.975, -0.405, 1.325, -0.305, 0.06, 1.5, MINT);
+    tap(s, 1.24, -0.355, 0.072);
+    arrow(s, ways[0], 0.8); arrow(s, ways[1], 0.8);
+    s.render(a, i, end - i);
+    a.tags = [[-1.4, -0.76, 0, 0, -1], [0, 0.92, 0, 1], [1.4, -0.57, 0.06, 2, 1]];   /* подпись графика — над ним, как заголовок */
+    return a;
+  }
+
+  /* Связки глазами людей: посетитель жмёт кнопку на сайте → бот пишет ему в телефон и предлагает кнопки →
+     у менеджера в CRM появляется новая карточка → команда получает сообщение в рабочем чате. */
+  function links() {
+    var a = buf(), s = sketch(), zs = 0.04, zb = 0.2, zc = -0.06, zm = 0.02, k, m;
+    var ways = [[-0.84, 0.05, zs, -0.31, 0.05, zb, VIOLET], [0.31, 0.22, zb, 0.66, 0.6, zc, VIOLET], [0.31, -0.2, zb, 0.63, -0.39, zm, SKY]];
+    /* сайт: окно браузера, заголовок, строка текста, поле и нажатая кнопка заявки */
+    s.round(-1.4, -0.3, -0.84, 0.3, 0.03, zs, 4.6, IVORY);
+    s.line(-1.4, 0.18, -0.84, 0.18, zs, 0.9, IVORY);
+    s.disc(-1.345, 0.24, 0.019, zs, 0.14, CORAL); s.disc(-1.29, 0.24, 0.019, zs, 0.14, AMBER); s.disc(-1.235, 0.24, 0.019, zs, 0.14, MINT);
+    s.fill(-1.34, 0.06, -1.04, 0.1, zs, 0.8, IVORY);
+    s.line(-1.34, -0.01, -0.94, -0.01, zs, 0.45, MIST);
+    s.round(-1.34, -0.13, -0.9, -0.05, 0, zs, 1.1, MIST);
+    s.fill(-1.34, -0.25, -1.06, -0.17, zs, 1.6, VIOLET);
+    tap(s, -1.1, -0.21, zs + 0.012);
+    /* бот, как его видит человек: чат в телефоне. В шапке сам бот, ниже его сообщение,
+       под сообщением кнопки (одна нажата) и строка ввода */
+    s.round(-0.31, -0.62, 0.31, 0.62, 0.08, zb, 6.2, IVORY);
+    s.line(-0.31, 0.2, 0.31, 0.2, zb, 0.7, MIST);
+    s.round(-0.14, 0.27, 0.14, 0.47, 0.05, zb, 2.2, IVORY);
+    s.disc(-0.06, 0.38, 0.03, zb, 0.5, MINT); s.disc(0.06, 0.38, 0.03, zb, 0.5, MINT);
+    s.line(-0.045, 0.315, 0.045, 0.315, zb, 0.22, IVORY);
+    s.line(0, 0.47, 0, 0.52, zb, 0.16, IVORY); s.disc(0, 0.542, 0.022, zb, 0.28, AMBER);
+    s.round(-0.25, -0.03, 0.15, 0.13, 0.05, zb, 1.4, SKY); s.fill(-0.22, -0.01, 0.12, 0.11, zb, 1.9, SKY);
+    s.round(-0.25, -0.23, -0.02, -0.09, 0.03, zb, 0.9, COBALT); s.fill(-0.235, -0.215, -0.035, -0.105, zb, 1.5, COBALT);
+    s.round(0.02, -0.23, 0.25, -0.09, 0.03, zb, 1, MIST);
+    s.round(-0.25, -0.4, 0.25, -0.27, 0.03, zb, 1.5, MIST);
+    s.round(-0.25, -0.56, 0.25, -0.48, 0.04, zb, 1, MIST);
+    tap(s, -0.1, -0.17, zb + 0.012);
+    /* CRM: доска из трёх колонок; карточки тех же цветов, что этапы воронки; новая карточка обведена */
+    s.round(0.66, 0.34, 1.4, 0.94, 0.03, zc, 4.4, MIST);
+    var cards = [3, 2, 1], cardCol = [VIOLET, COBALT, MINT];
+    for (k = 0; k < 3; k++) {
+      var cx0 = 0.71 + k * 0.225;
+      s.line(cx0, 0.86, cx0 + 0.19, 0.86, zc, 0.4, IVORY);
+      for (m = 0; m < cards[k]; m++) s.fill(cx0, 0.69 - m * 0.14, cx0 + 0.19, 0.79 - m * 0.14, zc, 1.05, cardCol[k]);
+    }
+    s.round(0.697, 0.677, 0.913, 0.803, 0.015, zc + 0.004, 0.85, IVORY);
+    /* рабочий чат: сообщение бота со значком «новое», ответ человека, снова бот; по бокам — кружки авторов */
+    var msgs = [[0.79, -0.46, 1.25, SKY, 0.71, MINT], [0.86, -0.68, 1.27, MIST, 1.35, IVORY], [0.79, -0.9, 1.14, SKY, 0.71, MINT]];
+    for (k = 0; k < msgs.length; k++) {
+      var g = msgs[k];
+      s.round(g[0], g[1], g[2], g[1] + 0.14, 0.05, zm, 1.4, g[3]);
+      s.fill(g[0] + 0.03, g[1] + 0.02, g[2] - 0.03, g[1] + 0.12, zm, 1.2, g[3]);
+      s.disc(g[4], g[1] + 0.07, 0.045, zm, 0.55, g[5]);
+    }
+    s.disc(1.26, -0.32, 0.034, zm + 0.01, 0.36, CORAL);
+    for (k = 0; k < ways.length; k++) arrow(s, ways[k], 0.9);
+    s.render(a, 0, packets(a, ways, 2, 0.04));
+    a.tags = [[-1.12, -0.37, zs, 0], [0, -0.69, zb, 1], [1.03, 0.28, zc, 2], [1.03, -0.97, zm, 3]];
+    return a;
+  }
+
+  /* Кабинет глазами инвестора: сколько вложено и сколько вернулось, ниже путь партии из девяти этапов —
+     пять пройдено, шестой идёт сейчас. То же самое у него в телефоне, списком сверху вниз. */
+  function cabinet() {
+    var oy = 0.12, a = buf(), s = sketch(function (v) { return [v[0], v[1] + oy, v[2]]; }), m, zp = 0.42, done = 5;
+    var sx0 = -0.67, sd = 0.224, sy = -0.26, py0 = 0.1, pd = 0.112;
+    var ways = [[sx0, sy + oy, 0.01, sx0 + done * sd, sy + oy, 0.01, MINT], [-1.29, py0 + oy, zp, -1.29, py0 - done * pd + oy, zp, MINT]];
+    s.round(-0.95, -0.72, 1.4, 0.78, 0.03, 0, 6.4, IVORY);                 /* окно */
+    s.line(-0.95, 0.6, 1.4, 0.6, 0, 1.6, IVORY);
+    s.disc(-0.85, 0.69, 0.034, 0, 0.3, CORAL); s.disc(-0.74, 0.69, 0.034, 0, 0.3, AMBER); s.disc(-0.63, 0.69, 0.034, 0, 0.3, MINT);
+    /* две цифры */
+    s.round(-0.82, 0.12, 0.16, 0.46, 0.03, 0, 2, MIST); s.line(-0.74, 0.38, -0.44, 0.38, 0, 0.3, MIST); s.fill(-0.74, 0.2, -0.3, 0.3, 0, 1.6, AMBER);
+    s.round(0.29, 0.12, 1.27, 0.46, 0.03, 0, 2, MIST); s.line(0.37, 0.38, 0.67, 0.38, 0, 0.3, MIST); s.fill(0.37, 0.2, 0.9, 0.3, 0, 1.8, MINT);
+    /* путь партии */
+    s.round(-0.82, -0.5, 1.27, -0.02, 0.03, 0, 2.6, MIST);
+    s.line(sx0, sy, sx0 + done * sd, sy, 0, 1.2, MINT);
+    s.dash(sx0 + done * sd, sy, sx0 + 8 * sd, sy, 0, 0.5, MIST, 0, 10);
+    for (m = 0; m < 9; m++) {
+      var nx = sx0 + m * sd;
+      if (m < done) s.disc(nx, sy, 0.05, 0.004, 0.6, MINT);
+      else if (m === done) { s.disc(nx, sy, 0.055, 0.004, 0.7, AMBER); s.arc(nx, sy, 0.1, 0, TAU, 0.004, 0.55, IVORY); }
+      else s.arc(nx, sy, 0.05, 0, TAU, 0.004, 0.45, MIST);
+    }
+    /* телефон впереди: те же этапы списком */
+    s.round(-1.4, -0.92, -0.84, 0.3, 0.07, zp, 5, IVORY);
+    s.line(-1.2, 0.22, -1.04, 0.22, zp, 0.3, IVORY);
+    s.line(-1.29, py0, -1.29, py0 - done * pd, zp, 0.4, MINT);
+    for (m = 0; m < 9; m++) {
+      var py = py0 - m * pd, now = m === done;
+      s.disc(-1.29, py, now ? 0.036 : 0.028, zp, now ? 0.4 : 0.26, m < done ? MINT : now ? AMBER : MIST);
+      s.line(-1.21, py, now ? -0.93 : -1, py, zp, now ? 0.42 : 0.26, now ? IVORY : MIST);
+    }
+    s.render(a, 0, packets(a, ways, 2, 0.03));
+    /* подписи: под окном, под телефоном, под первым этапом и над последним */
+    a.tags = [[0.22, -0.78 + oy, 0, 0], [-1.12, -0.98 + oy, zp, 1], [sx0 - 0.06, sy - 0.11 + oy, 0, 2, -1], [sx0 + 8 * sd + 0.06, sy + 0.21 + oy, 0, 3, 1]];
+    return a;
+  }
+
+  var forms = [mess(), pipeline(), field(), data(), links(), cabinet()];
+  /* Подписи предметов: по списку на картину, тексты приходят из разметки (data-labels, картины через «;»). */
+  (cv.getAttribute('data-labels') || '').split(';').forEach(function (set, n) { if (forms[n + 1]) forms[n + 1].names = set.split('|'); });
+
+  /* У каждой картины: насколько она «лежит» (карта — на столе), поворот к зрителю, размах покачивания,
+     сдвиг по горизонтали в долях радиуса, «дыхание» точек и масштаб. Схемы почти не качаются: их читают. */
+  var flat = [0, 0, 0, 0, 0, 0], yaw = [0, -0.1, -0.08, -0.12, -0.1, 0.1], sway = [0.45, 0.12, 0.12, 0.14, 0.12, 0.12];
+  var shift = [0.18, 0.1, 0.1, 0.1, 0.1, 0.1], breath = [0.012, 0.005, 0.006, 0.006, 0.005, 0.005], zoom = [0.84, 0.95, 0.95, 0.95, 0.95, 0.95];
+  /* подъём картины в долях радиуса: на первом экране снизу огромное имя, клубок над ним (Сергей 30.11: «анимация за имя заезжает») */
+  var lift = [0.34, 0, 0, 0, 0, 0];
+  /* На телефоне картина встаёт по центру и занимает столько места, сколько есть: полуширина и полувысота
+     каждой картины (с подписями) в её единицах и предел увеличения. */
+  var halfW = [0, 1.6, 1.62, 1.6, 1.6, 1.68], halfH = [0, 0.94, 1.17, 0.98, 1.06, 1.06], capS = [1, 1.12, 1.1, 1.12, 1.12, 1.1], zoomS = [1, 1, 1, 1, 1, 1];
+  function pose(i) { return [flat[i], yaw[i], sway[i], small ? 0 : shift[i], breath[i], (small ? zoomS : zoom)[i], small ? 0 : lift[i]]; }
+
+  var cur = new Float32Array(forms[0]), from = new Float32Array(N * 3), to = forms[0];
+  /* Цвет точки меняется на середине её собственного перелёта. */
+  var colNow = new Uint8Array(forms[0].col), colFrom = new Uint8Array(N), colTo = forms[0].col;
+  var delay = new Float32Array(N), off = new Float32Array(N * 3), ph = new Float32Array(N);
+  var SX = new Float32Array(N), SY = new Float32Array(N), SS = new Float32Array(N), SA = new Float32Array(N);
+  /* Посылки: сдвиг точки вдоль её пути и видимость (у концов пути посылка сходит на нет). */
+  var add = new Float32Array(N * 3), vis = new Float32Array(N), RUN = 1 / 2.6;
+  /* Подписи: чьи сейчас на экране и насколько видны. */
+  var tagA = 0, tagsOf = null;
+  for (var i = 0; i < N; i++) {
+    vis[i] = 1;
+    delay[i] = r() * 0.42; ph[i] = r() * TAU;
+    var u = r() * 2 - 1, th = r() * TAU, s = Math.sqrt(1 - u * u);
+    off[i * 3] = s * Math.cos(th); off[i * 3 + 1] = u; off[i * 3 + 2] = s * Math.sin(th);
+  }
+
+  var idx = 0, morphing = false, t0 = 0, MORPH = 1500;
+  /* Поза сейчас и поза, с которой начался переход: прерванный переход продолжается с места, без скачка. */
+  var poseNow = pose(0), poseFrom = pose(0);
+  var W = 0, H = 0, dpr = 1, cx = 0, cy = 0, R = 100, mx = 0, my = 0, tmx = 0, tmy = 0, running = false, visible = true, raf = 0;
+
+  function ease(t) { return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+
+  function size() {
+    var b = stage.getBoundingClientRect();
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = Math.max(1, Math.round(b.width)); H = Math.max(1, Math.round(b.height));
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    small = window.matchMedia && window.matchMedia('(max-width: 860px)').matches;
+    /* Сверху место занято шапкой, снизу — подписью картины. */
+    var top = navEl ? navEl.offsetHeight : 72, bottom = small ? 48 : 84, room = Math.max(120, H - top - bottom);
+    cy = top + room / 2;
+    if (small) { cx = W / 2; R = Math.min(room * 0.41, W * 0.36); }
+    else { cx = W * 0.7; R = Math.min(room * 0.36, W * 0.165); }
+    for (var n = 1; n < forms.length; n++) zoomS[n] = Math.max(0.72, Math.min(capS[n], (W / 2 - 8) / (halfW[n] * R), room / 2 / (halfH[n] * R)));
+  }
+
+  function setCaption(i) {
+    ticks.forEach(function (b, n) { b.setAttribute('aria-pressed', n === i ? 'true' : 'false'); });
+    blocks.forEach(function (el, n) { el.classList.toggle('on', n === i); });
+    if (!capEl || !ticks[i]) return;
+    var name = ticks[i].getAttribute('aria-label') || '';
+    capEl.classList.add('out');
+    window.setTimeout(function () { capEl.textContent = name; capEl.classList.remove('out'); }, 220);
+  }
+
+  /* Двигает посылки картины, в которую идёт переход; w — насколько она уже собрана. */
+  function flow(time, w) {
+    var fl = to.flow;
+    for (var n = 0; n < fl.n; n++) {
+      var i = fl.i0 + n, j = i * 3, m = n * 3, u = fl.ph[n] + time * RUN;
+      u -= Math.floor(u);
+      var d = (u - fl.ph[n]) * w, e = Math.min(u, 1 - u) / 0.12;
+      add[j] = fl.vec[m] * d; add[j + 1] = fl.vec[m + 1] * d; add[j + 2] = fl.vec[m + 2] * d;
+      vis[i] = 1 - w * (1 - (e > 1 ? 1 : e));
+    }
+  }
+  /* Перед сменой картины посылки остаются там, где их застали: перелёт начинается без скачка. */
+  function settle() {
+    var fl = to.flow;
+    if (!fl) return;
+    for (var n = 0; n < fl.n; n++) {
+      var i = fl.i0 + n, j = i * 3;
+      cur[j] += add[j]; cur[j + 1] += add[j + 1]; cur[j + 2] += add[j + 2];
+      add[j] = add[j + 1] = add[j + 2] = 0; vis[i] = 1;
+    }
+  }
+
+  function go(i, now) {
+    if (i === idx) return;
+    idx = i; setCaption(i);
+    settle();
+    if (mq.matches) { to = forms[i]; cur.set(to); colNow.set(to.col); poseNow = pose(i); morphing = false; draw(0); return; }
+    from.set(cur); to = forms[i]; colFrom.set(colNow); colTo = forms[i].col; poseFrom = poseNow.slice(); morphing = true; t0 = now;
+  }
+
+  function draw(now) {
+    var time = now / 1000, i, c, p = morphing ? Math.min(1, (now - t0) / MORPH) : 1, k = ease(p);
+    if (morphing) {
+      var tgt = pose(idx);
+      for (i = 0; i < 7; i++) poseNow[i] = poseFrom[i] + (tgt[i] - poseFrom[i]) * k;
+      for (i = 0; i < N; i++) {
+        var e = ease(Math.min(1, Math.max(0, (p - delay[i]) / 0.58))), amp = Math.sin(e * Math.PI) * 0.2, j = i * 3;
+        cur[j] = from[j] + (to[j] - from[j]) * e + off[j] * amp;
+        cur[j + 1] = from[j + 1] + (to[j + 1] - from[j + 1]) * e + off[j + 1] * amp;
+        cur[j + 2] = from[j + 2] + (to[j + 2] - from[j + 2]) * e + off[j + 2] * amp;
+        colNow[i] = e < 0.5 ? colFrom[i] : colTo[i];
+      }
+      if (p >= 1) morphing = false;
+    }
+    if (to.flow) flow(time, k);
+    mx += (tmx - mx) * 0.05; my += (tmy - my) * 0.05;
+    var fl = poseNow[0], lay = -Math.PI / 2 * fl, spin = poseNow[1] + Math.sin(time * 0.3) * poseNow[2] + mx * 0.3;
+    var tilt = 0.16 + 0.5 * fl + my * 0.1 + Math.sin(time * 0.21) * 0.03;
+    var cl = Math.cos(lay), sl = Math.sin(lay), cs = Math.cos(spin), ss = Math.sin(spin), ct = Math.cos(tilt), st = Math.sin(tilt);
+    var breathe = poseNow[4], f = 3.4, base = (small ? 1.55 : 1.8) * dpr, RR = R * poseNow[5], ox = poseNow[3] * RR, oy = poseNow[6] * RR;
+    for (i = 0; i < N; i++) {
+      var q = i * 3, b = Math.sin(time * 0.9 + ph[i]) * breathe;
+      var x = cur[q] + add[q] + off[q] * b, y = cur[q + 1] + add[q + 1] + off[q + 1] * b, z = cur[q + 2] + add[q + 2] + off[q + 2] * b;
+      var y1 = y * cl - z * sl, z1 = y * sl + z * cl;          /* уложить карту */
+      var x2 = x * cs + z1 * ss, z2 = -x * ss + z1 * cs;        /* поворот */
+      var y3 = y1 * ct - z2 * st, z3 = y1 * st + z2 * ct;       /* наклон к зрителю */
+      var sc = f / (f - z3), ux = cx + ox + x2 * RR * sc, uy = cy - oy - y3 * RR * sc;
+      if (ux < -4 || uy < -4 || ux > W + 4 || uy > H + 4) { SS[i] = 0; continue; }
+      var d = (z3 + 1.5) / 3; d = d < 0 ? 0 : d > 1 ? 1 : d;
+      SS[i] = base * (0.55 + 0.9 * d) * sc * vis[i]; SX[i] = ux * dpr; SY[i] = uy * dpr; SA[i] = 0.4 + 0.6 * d * d;
+    }
+    /* Рисуем по цветам: краска меняется восемь раз за кадр, а не на каждой точке. */
+    ctx.clearRect(0, 0, cv.width, cv.height);
+    for (c = 0; c < PAL.length; c++) {
+      ctx.fillStyle = PAL[c];
+      for (i = 0; i < N; i++) {
+        if (colNow[i] !== c) continue;
+        var sz = SS[i];
+        if (!sz) continue;
+        ctx.globalAlpha = SA[i];
+        ctx.fillRect(SX[i] - sz / 2, SY[i] - sz / 2, sz, sz);
+      }
+    }
+    /* Подписи. Сначала гаснут подписи прошлой картины, потом вместе с новой картиной проявляются её собственные. */
+    if (!running) { tagsOf = to.tags ? to : null; tagA = tagsOf ? 1 : 0; }
+    else {
+      tagA += ((tagsOf === to && to.tags ? k : 0) - tagA) * 0.14;
+      if (tagsOf !== to && tagA < 0.03) { tagsOf = to.tags ? to : null; tagA = 0; }
+    }
+    if (tagsOf && tagsOf.names && tagA > 0.02) {
+      var fs = Math.round((small ? 10.5 : 11) * dpr), pad = 5 * dpr;
+      ctx.font = '500 ' + fs + 'px "JetBrains Mono", ui-monospace, Menlo, monospace'; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+      ctx.letterSpacing = Math.round(dpr) + 'px';
+      for (i = 0; i < tagsOf.tags.length; i++) {
+        var g = tagsOf.tags[i], txt = (tagsOf.names[g[3]] || '').toUpperCase();
+        if (!txt) continue;
+        var gy = g[1] * cl - g[2] * sl, gz = g[1] * sl + g[2] * cl, gx = g[0] * cs + gz * ss, gz2 = -g[0] * ss + gz * cs;
+        var gsc = f / (f - (gy * st + gz2 * ct)), tx = (cx + ox + gx * RR * gsc) * dpr, ty = (cy - oy - (gy * ct - gz2 * st) * RR * gsc) * dpr;
+        var tw = ctx.measureText(txt).width, lx = g[4] < 0 ? tx : g[4] > 0 ? tx - tw : tx - tw / 2;
+        /* подложка цвета фона: подпись читается и поверх точек */
+        ctx.globalAlpha = tagA * 0.62; ctx.fillStyle = 'rgb(23,23,33)';
+        ctx.fillRect(lx - pad, ty - pad * 0.7, tw + pad * 2, fs + pad * 1.5);
+        ctx.globalAlpha = tagA; ctx.fillStyle = 'rgb(205,205,214)';
+        ctx.fillText(txt, lx, ty);
+      }
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function frame(now) {
+    raf = 0;
+    if (!running) return;
+    draw(now);
+    raf = window.requestAnimationFrame(frame);
+  }
+  function start() { if (!running && visible && !document.hidden && !mq.matches) { running = true; raf = window.requestAnimationFrame(frame); } }
+  function stop() { running = false; if (raf) { window.cancelAnimationFrame(raf); raf = 0; } }
+
+  /* Какой блок сейчас «ведёт» сцену: последний, чей заголовок поднялся выше линии.
+     На компьютере линия — в нижней части экрана, на телефоне — в полосе текста под сценой. */
+  function line() {
+    var vh = window.innerHeight;
+    if (!small) return vh * (list ? 0.5 : 0.78);
+    var sb = Math.min(stage.getBoundingClientRect().bottom, vh);
+    return sb + (vh - sb) * 0.6;
+  }
+  /* Телефон (textfx.js, data-tx="swap"): блоки стоят друг на друге и прилипают под сценой, поэтому смотрим на верх
+     самого блока: первый включается чуть раньше, следующие — когда доехали до места, чтобы смена шла на одном месте. */
+  var swap = document.documentElement.getAttribute('data-tx') === 'swap', list = document.documentElement.getAttribute('data-tx') === 'list';
+  function stickTop(el) { return parseFloat(window.getComputedStyle(el).top) || 0; }
+  function pick() {
+    var l = line(), best = 0, vh = window.innerHeight;
+    var sb = small ? Math.min(stage.getBoundingClientRect().bottom, vh) : 0;
+    for (var n = 1; n < blocks.length; n++) {
+      if (swap) {
+        if (blocks[n].getBoundingClientRect().top < stickTop(blocks[n]) + vh * (n === 1 ? 0.35 : 0.03)) best = n;
+        continue;
+      }
+      var h = blocks[n].firstElementChild || blocks[n];
+      if (h.getBoundingClientRect().top < l) best = n;
+    }
+    go(best, performance.now());
+  }
+  var queued = false;
+  function onScroll() {
+    if (queued) return;
+    queued = true;
+    window.requestAnimationFrame(function () { queued = false; pick(); });
+  }
+
+  size();
+  poseNow = pose(0);
+  story.classList.add('live');
+  blocks[0].classList.add('on');
+  draw(0);
+  pick();
+  start();
+
+  /* Куда прокрутить страницу, чтобы включился блок n. */
+  function target(n) {
+    var el = blocks[n];
+    if (!n || !el) return 0;
+    var vh = window.innerHeight;
+    /* прилипшие блоки показывают не своё место, считаем от начала рассказа */
+    if (swap) return el.parentElement.getBoundingClientRect().top + window.scrollY + (n - 1) * el.offsetHeight - stickTop(el) + 4;
+    var h = el.firstElementChild || el, want = small ? Math.min(stage.offsetHeight, vh) + 28 : vh * 0.34;
+    /* список (компьютер): страница встаёт так, чтобы список уже прилип к верху, а нужный пункт был открыт */
+    if (list) return Math.max(el.parentElement.getBoundingClientRect().top + window.scrollY, window.scrollY + h.getBoundingClientRect().top - vh * 0.4);
+    return window.scrollY + h.getBoundingClientRect().top - want;
+  }
+  function jump(n) { window.scrollTo({ top: Math.max(0, target(n)), behavior: mq.matches ? 'auto' : 'smooth' }); }
+  ticks.forEach(function (b, n) { b.addEventListener('click', function () { jump(n); }); });
+
+  /* Колесо мыши внутри рассказа: одно движение — один блок (Сергей, 30.11.2026: «чтобы не надо было долго
+     колесом крутить»). Инерция тачпада после перехода гасится: следующий переход — только после паузы.
+     На последнем блоке вниз и на первом экране вверх прокрутка обычная, как и на телефоне. */
+  var wheelLock = false, jumpAt = 0, lastWheel = 0;
+  window.addEventListener('wheel', function (e) {
+    if (small || e.ctrlKey || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
+    var now = performance.now(), gap = now - lastWheel;
+    lastWheel = now;
+    if (wheelLock) {
+      if (now - jumpAt > 650 && gap > 180) wheelLock = false;
+      else { e.preventDefault(); return; }
+    }
+    var rb = story.getBoundingClientRect();
+    if (rb.top > 2 || rb.bottom < window.innerHeight * 0.92) return;
+    var next = idx + (e.deltaY > 0 ? 1 : -1);
+    if (next < 0 || next >= blocks.length) return;
+    e.preventDefault();
+    wheelLock = true; jumpAt = now;
+    jump(next);
+  }, { passive: false });
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('pointermove', function (e) {
+    if (e.pointerType === 'touch' || !visible) return;
+    tmx = (e.clientX / window.innerWidth) * 2 - 1; tmy = (e.clientY / window.innerHeight) * 2 - 1;
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', function () { tmx = 0; tmy = 0; });
+  function relayout() { size(); if (!morphing) poseNow = pose(idx); pick(); if (!running) draw(performance.now()); }
+  if (window.ResizeObserver) new ResizeObserver(relayout).observe(stage);
+  else window.addEventListener('resize', relayout);
+  if (window.IntersectionObserver) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; if (visible) start(); else stop(); }, { threshold: 0.02 }).observe(stage);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
+})();
+
+/* Движение нижней части страницы (Сергей 30.11.2026: «слишком всё просто… ничего не выделяется,
+   поработаем над концептом каждого блока»).
+   - [data-rise]: элемент проявляется, когда доходит до экрана; у заголовков слова поднимаются по одному.
+   - «Когда меня зовут»: боль перечёркивается, под ней проявляется решение — когда строка у середины экрана.
+   - «Как я захожу»: линия шкалы заполняется по прокрутке, точки шагов загораются.
+   - [data-count]: числа досчитывают до своего значения при первом показе.
+   Без скрипта всё видно сразу; при «уменьшить движение» — тоже, без анимации. */
+(function () {
+  var root = document.documentElement;
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!('IntersectionObserver' in window) || still) return;
+  root.classList.add('lowfx');
+  var lang = root.lang || 'ru';
+  var fmt = window.Intl ? new Intl.NumberFormat(lang === 'ru' ? 'ru-RU' : lang === 'es' ? 'es-AR' : 'en-US') : null;
+
+  function count(el) {
+    var to = +el.getAttribute('data-count'), suf = el.getAttribute('data-suf') || '', t0 = performance.now(), dur = 1400;
+    var keep = el.textContent, pre = (keep.match(/^[^0-9]*/) || [''])[0];
+    function step(now) {
+      var k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 4), v = Math.round(to * e);
+      if (k < 1) { el.textContent = pre + (fmt ? fmt.format(v) : v) + suf; requestAnimationFrame(step); }
+      else el.textContent = keep;
+    }
+    requestAnimationFrame(step);
+  }
+
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      var el = en.target;
+      el.classList.add('in');
+      Array.prototype.forEach.call(el.querySelectorAll('[data-count]'), count);
+      io.unobserve(el);
+    });
+  }, { rootMargin: '0px 0px -12% 0px', threshold: 0.12 });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-rise]'), function (el) {
+    if (el.closest('.story')) return;
+    io.observe(el);
+  });
+
+  /* Боль перечёркивается, когда строка проходит середину экрана; обратно — если уйти выше. */
+  var pains = Array.prototype.slice.call(document.querySelectorAll('.pain'));
+  var track = document.querySelector('#how .track');
+  var queued = false;
+  function tick() {
+    queued = false;
+    var vh = window.innerHeight;
+    pains.forEach(function (li) {
+      var r = li.getBoundingClientRect();
+      li.classList.toggle('done', r.top + r.height * 0.35 < vh * 0.55);
+    });
+    if (track) {
+      var r = track.getBoundingClientRect(), k = (vh * 0.62 - r.top) / Math.max(1, r.height);
+      k = k < 0 ? 0 : k > 1 ? 1 : k;
+      track.style.setProperty('--p', k.toFixed(3));
+      Array.prototype.forEach.call(track.querySelectorAll('.tl > li'), function (li, n) { li.classList.toggle('lit', k > n / 3 + 0.02); });
+    }
+  }
+  function ask() { if (!queued) { queued = true; requestAnimationFrame(tick); } }
+  window.addEventListener('scroll', ask, { passive: true });
+  window.addEventListener('resize', ask);
+  tick();
+})();
+</script>
+</body>
+</html>
