@@ -1563,10 +1563,13 @@ html:not(.lowfx) .rail i{width:100%}
   var lang = root.lang || 'ru';
   var fmt = window.Intl ? new Intl.NumberFormat(lang === 'ru' ? 'ru-RU' : lang === 'es' ? 'es-AR' : 'en-US') : null;
 
+  /* Исходный текст числа хранится один раз: при повторном показе отсчёт не должен взять промежуточное значение. */
   function count(el) {
     var to = +el.getAttribute('data-count'), suf = el.getAttribute('data-suf') || '', t0 = performance.now(), dur = 1400;
-    var keep = el.textContent, pre = (keep.match(/^[^0-9]*/) || [''])[0];
+    if (el._full == null) el._full = el.textContent;
+    var keep = el._full, pre = (keep.match(/^[^0-9]*/) || [''])[0], run = el._run = (el._run || 0) + 1;
     function step(now) {
+      if (run !== el._run) return;
       var k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 4), v = Math.round(to * e);
       if (k < 1) { el.textContent = pre + (fmt ? fmt.format(v) : v) + suf; requestAnimationFrame(step); }
       else el.textContent = keep;
@@ -1574,15 +1577,22 @@ html:not(.lowfx) .rail i{width:100%}
     requestAnimationFrame(step);
   }
 
+  /* В обе стороны (Сергей 01.12.2026: «когда наверх поднимаюсь — обратная анимация»): вниз — блок проявляется,
+     слова поднимаются, числа досчитывают; при прокрутке вверх блок, уходящий за нижний край, гаснет обратно
+     (переходы в CSS играют назад), а при новом спуске всё повторяется. Блок, ушедший за верхний край, остаётся. */
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (en) {
-      if (!en.isIntersecting) return;
-      var el = en.target;
-      el.classList.add('in');
-      Array.prototype.forEach.call(el.querySelectorAll('[data-count]'), count);
-      io.unobserve(el);
+      var el = en.target, below = en.boundingClientRect.top > (en.rootBounds ? en.rootBounds.top + en.rootBounds.height / 2 : window.innerHeight / 2);
+      if (en.intersectionRatio >= 0.12) {
+        if (el.classList.contains('in')) return;
+        el.classList.add('in');
+        Array.prototype.forEach.call(el.querySelectorAll('[data-count]'), count);
+      } else if (below && el.classList.contains('in')) {
+        el.classList.remove('in');
+        Array.prototype.forEach.call(el.querySelectorAll('[data-count]'), function (n) { n._run = (n._run || 0) + 1; if (n._full != null) n.textContent = n._full; });
+      }
     });
-  }, { rootMargin: '0px 0px -12% 0px', threshold: 0.12 });
+  }, { rootMargin: '0px 0px -12% 0px', threshold: [0, 0.12] });
   Array.prototype.forEach.call(document.querySelectorAll('[data-rise]'), function (el) {
     if (el.closest('.story')) return;
     io.observe(el);
