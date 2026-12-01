@@ -2,12 +2,12 @@
 
 > Консалтинг и внедрение: автоматизация процессов, организация работы команд, данные, CRM, боты, сайты и приложения. Свои компании: PilotaVenta и Latigo.
 
-Строю свои компании и консультирую чужие. Внедряю везде одно и то же: автоматизацию процессов, организацию работы команд, данные, CRM, ботов, сайты и приложения.
+Строю свои компании и консультирую партнёров. Упорядочиваю хаос в бизнесе: автоматизирую процессы, выстраиваю работу команд, собираю данные, делаю CRM, ботов, сайты и приложения.
 
 ## Мои проекты
 
-- PilotaVenta — Founder, Developer. Рабочее место продавца Mercado Libre: всё управление магазином в одном окне, удобнее кабинета самой площадки.
-- Latigo — Co-founder, Developer. Импорт из Китая на деньги инвесторов: товар выбирается по данным рынка, продажи идут на Mercado Libre, инвестор видит свою партию в кабинете.
+- PilotaVenta — Founder, Developer. Платформа для роста продаж на Mercado Libre: продавец принимает решения по данным рынка и ведёт весь магазин в одном сервисе.
+- Latigo — Co-founder, Developer. Селлер на Mercado Libre: развиваем свой магазин и помогаем другим селлерам выходить на маркетплейсы Латинской Америки.
 - ALTA Community — Consultant, Integrator, Developer. Глобальное сообщество русскоязычных предпринимателей, экспертов и инвесторов со своей конференцией LatAm Insights.
 - JET Powerbanks Argentina — Consultant, Integrator, Developer. Международная сеть шеринга пауэрбанков: станции в кафе, торговых центрах и клиниках. Запуск в Аргентине.
 - VR Arena — Consultant, Integrator. Парки виртуальной реальности в Буэнос-Айресе (теперь VR Parque): игры, дни рождения, корпоративы и франшиза.
@@ -17,7 +17,7 @@
 
 Работаю помесячно. Цена зависит от объёма. Код, доступы и данные остаются у вас.
 - Одно направление: $1 500 в месяц. Одна система: CRM, бот, дашборд, сайт или приложение. Доработки каждую неделю, созвон раз в неделю.
-- Два-три направления: $2 500 в месяц. CRM, боты и дашборды в одной связке. Скрипты, сайт и тексты на испанском. Два созвона в неделю и чат с командой.
+- Два-три направления: $2 500 в месяц. CRM, боты и дашборды в одной связке. Скрипты, сайт и тексты на языке ваших клиентов. Два созвона в неделю и чат с командой.
 - Весь технический контур: $4 000 в месяц. Техническая часть и все данные на мне. Кабинеты для партнёров и инвесторов. На связи с командой каждый день.
 
 Партнёрство с долей возможно поверх фикса, когда цифры проекта уже видны.
@@ -30,12 +30,12 @@ https://neuroba.dev/
 
 > Consulting and implementation: process automation, team organisation, data, CRMs, bots, websites and apps. Own companies: PilotaVenta and Latigo.
 
-I build my own companies and consult for others. Everywhere I implement the same things: process automation, team organisation, data, CRMs, bots, websites and apps.
+I build my own companies and consult for partners. I bring order to business chaos: automating processes, organising teams, gathering data, building CRMs, bots, websites and apps.
 
 ## My projects
 
-- PilotaVenta — Founder, Developer. A Mercado Libre seller's workspace: running the whole store from one window, easier than the platform's own panel.
-- Latigo — Co-founder, Developer. Imports from China funded by investors: products are picked from market data, sold on Mercado Libre, and each investor follows their batch in a portal.
+- PilotaVenta — Founder, Developer. A platform for growing sales on Mercado Libre: sellers make decisions on market data and run the whole store in one service.
+- Latigo — Co-founder, Developer. A Mercado Libre seller: we grow our own store and help other sellers enter Latin American marketplaces.
 - ALTA Community — Consultant, Integrator, Developer. A global community of Russian-speaking entrepreneurs, experts and investors, with its own LatAm Insights conference.
 - JET Powerbanks Argentina — Consultant, Integrator, Developer. An international powerbank-sharing network: stations in cafés, malls and clinics. Launching in Argentina.
 - VR Arena — Consultant, Integrator. Virtual reality parks in Buenos Aires (now VR Parque): games, birthdays, corporate events and a franchise.
@@ -45,7 +45,7 @@ I build my own companies and consult for others. Everywhere I implement the same
 
 I work month to month. The price depends on scope. Code, access and data stay with you.
 - One area: $1,500 per month. One system: a CRM, a bot, a dashboard, a website or an app. Improvements every week and a weekly call.
-- Two or three areas: $2,500 per month. CRM, bots and dashboards wired together. Scripts, website and copy in Spanish. Two calls a week and a chat with the team.
+- Two or three areas: $2,500 per month. CRM, bots and dashboards wired together. Scripts, website and copy in your clients' language. Two calls a week and a chat with the team.
 - The whole technical side: $4,000 per month. The technical side and all the data are on me. Portals for partners and investors. In touch with the team every day.
 
 A partnership with a share is possible on top of the fixed fee, once the project's numbers are visible.
