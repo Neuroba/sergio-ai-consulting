@@ -8,7 +8,7 @@
 
 - PilotaVenta — Founder, Developer. Платформа для роста продаж на Mercado Libre: продавец принимает решения по данным рынка и ведёт весь магазин в одном сервисе.
 - Latigo — Co-founder, Developer. Селлер на Mercado Libre: развиваем свой магазин и помогаем другим селлерам выходить на маркетплейсы Латинской Америки.
-- ALTA Community — Consultant, Integrator, Developer. Глобальное сообщество русскоязычных предпринимателей, экспертов и инвесторов со своей конференцией LatAm Insights.
+- ALTA Community — Consultant, Integrator, Developer. Глобальное бизнес-сообщество: предприниматели, эксперты и инвесторы, которые вместе решают большие задачи.
 - JET Powerbanks Argentina — Consultant, Integrator, Developer. Международная сеть шеринга пауэрбанков: станции в кафе, торговых центрах и клиниках. Запуск в Аргентине.
 - VR Arena — Consultant, Integrator. Парки виртуальной реальности в Буэнос-Айресе (теперь VR Parque): игры, дни рождения, корпоративы и франшиза.
 - PicadaRica — Founder. Своё производство премиального вяленого мяса в Буэнос-Айресе: свой бренд, своя сеть продавцов и точки продаж, в том числе в сетях.
@@ -36,7 +36,7 @@ I build my own companies and consult for partners. I bring order to business cha
 
 - PilotaVenta — Founder, Developer. A platform for growing sales on Mercado Libre: sellers make decisions on market data and run the whole store in one service.
 - Latigo — Co-founder, Developer. A Mercado Libre seller: we grow our own store and help other sellers enter Latin American marketplaces.
-- ALTA Community — Consultant, Integrator, Developer. A global community of Russian-speaking entrepreneurs, experts and investors, with its own LatAm Insights conference.
+- ALTA Community — Consultant, Integrator, Developer. A global business community: entrepreneurs, experts and investors taking on big goals together.
 - JET Powerbanks Argentina — Consultant, Integrator, Developer. An international powerbank-sharing network: stations in cafés, malls and clinics. Launching in Argentina.
 - VR Arena — Consultant, Integrator. Virtual reality parks in Buenos Aires (now VR Parque): games, birthdays, corporate events and a franchise.
 - PicadaRica — Founder. Its own premium beef jerky production in Buenos Aires: its own brand, its own sales network and points of sale, including chains.
