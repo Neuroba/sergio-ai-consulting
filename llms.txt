@@ -6,6 +6,7 @@
 
 ## Мои проекты
 
+- Студия роликов — Founder, Developer. Сервис для авторов и компаний: короткий ролик с вашим голосом и аватаром собирается в одном окне, от идеи до публикации, без съёмок.
 - PilotaVenta — Founder, Developer. Платформа для роста продаж на Mercado Libre: продавец принимает решения по данным рынка и ведёт весь магазин в одном сервисе.
 - Latigo — Co-founder, Developer. Селлер на Mercado Libre: развиваем свой магазин и помогаем другим селлерам выходить на маркетплейсы Латинской Америки.
 - ALTA Community — Consultant, Integrator, Developer. Глобальное бизнес-сообщество: предприниматели, эксперты и инвесторы, которые вместе решают большие задачи.
@@ -34,6 +35,7 @@ I build my own companies and consult for partners. I bring order to business cha
 
 ## My projects
 
+- Video Studio — Founder, Developer. A service for creators and companies: a short video with your own voice and avatar comes together in one window, from idea to publishing, with no filming.
 - PilotaVenta — Founder, Developer. A platform for growing sales on Mercado Libre: sellers make decisions on market data and run the whole store in one service.
 - Latigo — Co-founder, Developer. A Mercado Libre seller: we grow our own store and help other sellers enter Latin American marketplaces.
 - ALTA Community — Consultant, Integrator, Developer. A global business community: entrepreneurs, experts and investors taking on big goals together.
